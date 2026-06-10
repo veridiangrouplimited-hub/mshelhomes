@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Mshel Homes | Own a Piece of the World</title>
+<meta name="description" content="Mshel Homes is a trusted real estate developer offering luxury living, affordable property options, land banking, and smart investments across Nigeria."/>
+<meta property="og:title" content="Mshel Homes | Own a Piece of the World"/>
+<meta property="og:description" content="Trusted real estate developer offering luxury living, land banking, and smart investments across Nigeria."/>
+<meta property="og:type" content="website"/>
+<link rel="icon" href="logo-png.webp"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="pgbar"></div>
+
+<!-- ══════════════════════ NAVBAR ══════════════════════ -->
+<nav id="navbar" class="transparent" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><img src="logo-png.webp" alt="Mshel Homes"/></a>
+
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+
+      <li class="nav-item">
+        <a href="about.html" class="nav-link">About <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="about.html"><span class="dd-icon">🏢</span>About Us</a>
+          <a href="about.html#achievements"><span class="dd-icon">🏆</span>Achievements</a>
+          <a href="about.html#services"><span class="dd-icon">⚙️</span>Services</a>
+          <a href="about.html#faq"><span class="dd-icon">❓</span>FAQ</a>
+          <a href="about.html#contact"><span class="dd-icon">✉️</span>Contact</a>
+          <a href="blog.html"><span class="dd-icon">📰</span>Market Report</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a href="ultra.html" class="nav-link">Properties <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="ultra.html"><span class="dd-icon">💎</span>Ultra Estates</a>
+          <a href="sites-services.html"><span class="dd-icon">🌱</span>Sites &amp; Services</a>
+          <a href="third-party.html"><span class="dd-icon">🔑</span>Third Party Sale</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a href="index.html#locations" class="nav-link">Our Offices <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Lagos Branch</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Kano Branch</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Yola Branch</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Wuse Office</a>
+        </div>
+      </li>
+
+      <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+      <li class="nav-item"><a href="career.html" class="nav-link">Career</a></li>
+
+      <li class="nav-item">
+        <a href="#" class="nav-link">Login <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#"><span class="dd-icon">👤</span>Staff Login</a>
+          <a href="#"><span class="dd-icon">🏠</span>Client Login</a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="about.html#contact" class="btn btn-outline-white btn-sm">Book Inspection</a>
+      <a href="#earn-cta" class="earn-pill">✦ Earn with Us</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="mob-overlay" id="mobOverlay"></div>
+<nav class="mob-nav" id="mobNav">
+  <div class="mob-header">
+    <img src="logo-png.webp" alt="Mshel Homes"/>
+    <button class="mob-close" id="mobClose">✕</button>
+  </div>
+  <div class="mob-links">
+    <div class="mob-item"><a href="index.html" class="mob-row" style="display:block">Home</a></div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sub-about')">About <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sub-about">
+        <a href="about.html" onclick="closeMob()">About Us</a>
+        <a href="about.html#achievements" onclick="closeMob()">Achievements</a>
+        <a href="about.html#services" onclick="closeMob()">Services</a>
+        <a href="about.html#faq" onclick="closeMob()">FAQ</a>
+        <a href="about.html#contact" onclick="closeMob()">Contact</a>
+      </div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sub-props')">Properties <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sub-props">
+        <a href="ultra.html" onclick="closeMob()">Ultra Estates</a>
+        <a href="sites-services.html" onclick="closeMob()">Sites &amp; Services</a>
+        <a href="third-party.html" onclick="closeMob()">Third Party Sale</a>
+      </div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sub-offices')">Our Offices <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sub-offices">
+        <a href="index.html#locations" onclick="closeMob()">Lagos</a>
+        <a href="index.html#locations" onclick="closeMob()">Kano</a>
+        <a href="index.html#locations" onclick="closeMob()">Yola</a>
+        <a href="index.html#locations" onclick="closeMob()">Wuse</a>
+      </div>
+    </div>
+    <div class="mob-item"><a href="blog.html" class="mob-row" style="display:block">Blog</a></div>
+    <div class="mob-item"><a href="career.html" class="mob-row" style="display:block">Career</a></div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sub-login')">Login <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sub-login">
+        <a href="#">Staff Login</a>
+        <a href="#">Client Login</a>
+      </div>
+    </div>
+  </div>
+  <div class="mob-footer">
+    <a href="#earn-cta" class="btn btn-gold btn-block" onclick="closeMob()">✦ Earn with Us</a>
+    <a href="about.html#contact" class="btn btn-outline-white btn-block" onclick="closeMob()">Book Inspection</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════ HERO (clean, no overlapping stats) ══════════════════════ -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="hero-tag"><span class="pulse"></span>Nigeria's Premier Real Estate Developer</div>
+    <h1>Own a Piece<br/>of the <em>World.</em></h1>
+    <p>Discover premium estates, land banking, and smart investment opportunities with Mshel Homes — redefining real estate value across Nigeria since 2018.</p>
+    <div class="hero-btns">
+      <a href="ultra.html" class="btn btn-gold btn-lg">Explore Properties →</a>
+      <a href="about.html#contact" class="btn btn-outline-white btn-lg">Book Free Inspection</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ SEARCH BAR (separate section, no overlap) ══════════════════════ -->
+<section id="search-bar" style="padding:0;background:var(--off)">
+  <div class="container">
+    <div class="search-card" style="margin-top:0;border-radius:0 0 var(--r-lg) var(--r-lg);border-top:none;border-bottom:3px solid var(--gold)">
+      <div class="sf">
+        <label for="s-type">Property Type</label>
+        <select id="s-type">
+          <option value="">All Types</option><option>Ultra Estate</option>
+          <option>Sites &amp; Services</option><option>Third Party Sale</option><option>Land</option>
+        </select>
+      </div>
+      <div class="sf">
+        <label for="s-loc">Location</label>
+        <select id="s-loc"><option value="">All Locations</option><option>Abuja</option><option>Lagos</option><option>Kano</option><option>Yola</option></select>
+      </div>
+      <div class="sf">
+        <label for="s-budget">Budget</label>
+        <select id="s-budget"><option value="">Any Budget</option><option>₦500k–₦2M</option><option>₦2M–₦5M</option><option>₦5M–₦20M</option><option>₦20M+</option></select>
+      </div>
+      <div class="sf">
+        <label for="s-kw">Keyword</label>
+        <input type="text" id="s-kw" placeholder="e.g. Guzape, Hutu…"/>
+      </div>
+      <div style="flex-shrink:0">
+        <button class="btn btn-navy" onclick="doSearch()" style="height:47px;padding:0 24px"><i class="fas fa-search" style="margin-right:6px"></i>Search</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ STATS BAND ══════════════════════ -->
+<section id="stats-band">
+  <div class="container">
+    <div class="stats-row" style="grid-template-columns:repeat(4,1fr)">
+      <div class="stat-col" data-reveal="up" data-delay="100"><span class="stat-num" data-count="2000" data-suf="+">0</span><span class="stat-lbl">Properties</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="200"><span class="stat-num" data-count="6000" data-suf="+">0</span><span class="stat-lbl">Happy Clients</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="300"><span class="stat-num" data-count="89" data-suf="+">0</span><span class="stat-lbl">Locations</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="400"><span class="stat-num" data-pre="₦" data-count="10" data-suf="B+">0</span><span class="stat-lbl">Realty Paid Out</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ VALUE PROPOSITION ══════════════════════ -->
+<section id="value-prop" class="section section-dk">
+  <div class="container text-center">
+    <span class="eyebrow" style="justify-content:center">Why Mshel Homes</span>
+    <h2 class="sec-head">Built on Five Pillars of Trust</h2>
+    <p class="sec-sub" style="margin:0 auto">Every property we develop rests on these core commitments.</p>
+    <div class="vp-grid">
+      <div class="vp-card" data-reveal="up" data-delay="100"><span class="vp-icon">🛡️</span><h4>Trust &amp; Integrity</h4><p>Fully documented, verified properties with transparent processes.</p></div>
+      <div class="vp-card" data-reveal="up" data-delay="200"><span class="vp-icon">📈</span><h4>Return on Investment</h4><p>Strategic locations and high-growth markets deliver real returns.</p></div>
+      <div class="vp-card" data-reveal="up" data-delay="300"><span class="vp-icon">💰</span><h4>Affordability</h4><p>Flexible payment plans make ownership accessible to everyone.</p></div>
+      <div class="vp-card" data-reveal="up" data-delay="400"><span class="vp-icon">🏰</span><h4>Luxury Living</h4><p>Premium finishes, world-class architecture, lifestyle design.</p></div>
+      <div class="vp-card" data-reveal="up" data-delay="500"><span class="vp-icon">🌱</span><h4>Land Banking</h4><p>Secure land today and watch your investment multiply over time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ PROPERTY OPTIONS ══════════════════════ -->
+<section id="properties" class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="max-width:600px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Property Options</span>
+      <h2 class="sec-head">Find Your Perfect Match</h2>
+      <p class="sec-sub" style="margin:0 auto">From premium estates to strategic land investments — a Mshel Homes option for every goal and budget.</p>
+    </div>
+    <div class="prop-grid">
+      <div class="prop-card" data-reveal="up" data-delay="100">
+        <div class="prop-img">
+          <img src="https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ultra luxury estate" loading="lazy"/>
+          <span class="prop-badge">Ultra Premium</span>
+          <span class="prop-name">Ultra Estates</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-chips"><span class="prop-chip">Fully Serviced</span><span class="prop-chip">Gated</span><span class="prop-chip">24/7 Security</span></div>
+          <p>Flagship estates where architectural excellence meets intelligent design — built for those who demand the very best.</p>
+          <div class="prop-footer">
+            <div><span class="prop-from">Starting from</span><strong style="font-family:var(--ff-display);font-size:1.1rem;color:var(--navy-dk)">₦5,000,000</strong></div>
+            <a href="ultra.html" class="btn btn-navy btn-sm">View →</a>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card" data-reveal="up" data-delay="200">
+        <div class="prop-img">
+          <img src="https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sites and services land" loading="lazy"/>
+          <span class="prop-badge">Land Banking</span>
+          <span class="prop-name">Sites &amp; Services</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-chips"><span class="prop-chip">Survey Plans</span><span class="prop-chip">Road Access</span><span class="prop-chip">Flexible Payment</span></div>
+          <p>Strategic land plots with essential infrastructure already in place — the smart investor's gateway to long-term wealth creation.</p>
+          <div class="prop-footer">
+            <div><span class="prop-from">Starting from</span><strong style="font-family:var(--ff-display);font-size:1.1rem;color:var(--navy-dk)">₦800,000</strong></div>
+            <a href="sites-services.html" class="btn btn-navy btn-sm">View →</a>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card" data-reveal="up" data-delay="300">
+        <div class="prop-img">
+          <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Third party sale" loading="lazy"/>
+          <span class="prop-badge">Resale</span>
+          <span class="prop-name">Third Party Sale</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-chips"><span class="prop-chip">Title Verified</span><span class="prop-chip">Agent Support</span><span class="prop-chip">Negotiable</span></div>
+          <p>Curated verified resale properties and third-party listings — trusted, title-clear assets backed by the Mshel Homes standard.</p>
+          <div class="prop-footer">
+            <div><span class="prop-from">Starting from</span><strong style="font-family:var(--ff-display);font-size:1.1rem;color:var(--navy-dk)">₦2,000,000</strong></div>
+            <a href="third-party.html" class="btn btn-navy btn-sm">View →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:48px"><a href="about.html#contact" class="btn btn-gold btn-lg">Book a Free Inspection Today</a></div>
+  </div>
+</section>
+
+<!-- ══════════════════════ STATISTICS (full) ══════════════════════ -->
+<section id="stats-sec" class="section" style="background:var(--navy);padding:80px 0">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <span class="eyebrow" style="justify-content:center;color:var(--gold)">By The Numbers</span>
+      <h2 style="color:var(--white)">Our Impact in Figures</h2>
+    </div>
+    <div class="stats-row">
+      <div class="stat-col" data-reveal="up" data-delay="100"><span class="stat-num" data-count="2000" data-suf="+">0</span><span class="stat-lbl">Properties</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="150"><span class="stat-num" data-count="60" data-suf="+">0</span><span class="stat-lbl">Site Engineers</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="200"><span class="stat-num" data-count="400" data-suf="+">0</span><span class="stat-lbl">Office Staff</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="250"><span class="stat-num" data-count="89" data-suf="+">0</span><span class="stat-lbl">Locations</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="300"><span class="stat-num" data-pre="₦" data-count="10" data-suf="B+">0</span><span class="stat-lbl">Paid in Realty</span></div>
+      <div class="stat-col" data-reveal="up" data-delay="350"><span class="stat-num" data-count="6000" data-suf="+">0</span><span class="stat-lbl">Clients</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ TESTIMONIALS ══════════════════════ -->
+<section id="testimonials" class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="max-width:580px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Client Stories</span>
+      <h2 class="sec-head">Trusted by Thousands</h2>
+      <p class="sec-sub" style="margin:0 auto">Hear directly from the clients whose dreams we've helped bring to life.</p>
+    </div>
+    <div class="test-outer" style="margin-top:56px" data-reveal="up">
+      <div class="test-viewport" id="testViewport">
+        <div class="test-track" id="testTrack">
+          <div class="test-card"><div class="test-stars">★★★★★</div><p class="test-quote">Buying my first plot through Mshel Homes was the best financial decision I ever made. The process was smooth and I had my documents within weeks. I already own two plots now.</p><div class="test-author"><div class="test-avatar">AO</div><div><h5>Adaora Okonkwo</h5><span>Sites &amp; Services Client — Abuja</span></div></div></div>
+          <div class="test-card"><div class="test-stars">★★★★★</div><p class="test-quote">The flexible payment plan made homeownership a reality for my family. I never imagined I could afford a property in a fully serviced estate on a middle-income salary.</p><div class="test-author"><div class="test-avatar">KA</div><div><h5>Kamaru Aliyu</h5><span>Ultra Estate Client — Kano</span></div></div></div>
+          <div class="test-card"><div class="test-stars">★★★★★</div><p class="test-quote">I was initially sceptical, but the site inspection completely won me over. Everything promised was exactly as described. Mshel Homes has earned a lifelong customer in me.</p><div class="test-author"><div class="test-avatar">FE</div><div><h5>Fatima El-Amin</h5><span>Land Banking Client — Yola</span></div></div></div>
+          <div class="test-card"><div class="test-stars">★★★★★</div><p class="test-quote">As an investor in the diaspora, finding a trustworthy developer was my biggest challenge. Mshel Homes' documentation process gave me complete peace of mind throughout.</p><div class="test-author"><div class="test-avatar">CO</div><div><h5>Chukwudi Ogbonnaya</h5><span>Investment Client — Lagos</span></div></div></div>
+          <div class="test-card"><div class="test-stars">★★★★★</div><p class="test-quote">Their consultancy team walked me through every step — from choosing the right estate to understanding the infrastructure levy. I felt guided, not just sold to. That's rare.</p><div class="test-author"><div class="test-avatar">BN</div><div><h5>Blessing Nwachukwu</h5><span>Consultancy Client — Abuja</span></div></div></div>
+          <div class="test-card"><div class="test-stars">★★★★★</div><p class="test-quote">The value of my land has already appreciated significantly since purchase. Mshel Homes picks locations that grow. I've referred my colleagues and will keep recommending them.</p><div class="test-author"><div class="test-avatar">TM</div><div><h5>Tunde Makinde</h5><span>Long-term Investor — Abuja</span></div></div></div>
+        </div>
+      </div>
+      <div class="test-controls">
+        <button class="test-arr" id="testPrev" aria-label="Previous">←</button>
+        <div class="test-dots" id="testDots"></div>
+        <button class="test-arr" id="testNext" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ BLOG PREVIEW ══════════════════════ -->
+<section id="blog-preview" class="section">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:0">
+      <div><span class="eyebrow">Market Insights</span><h2 class="sec-head">The Real Estate Pulse</h2></div>
+      <a href="blog.html" class="btn btn-outline-gold">All Articles →</a>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card" data-reveal="up" data-delay="100">
+        <div class="blog-img"><img src="https://images.pexels.com/photos/534151/pexels-photo-534151.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Real estate investment" loading="lazy"/><span class="blog-cat">Investment</span></div>
+        <div class="blog-body"><div class="blog-date"><i class="far fa-calendar-alt" style="margin-right:5px"></i>May 10, 2025</div><h4>Why Real Estate Remains One of the Safest Investments in Nigeria</h4><p>As global markets fluctuate, Nigerian land and property continue to deliver consistent long-term gains for patient investors.</p><a href="blog-single.html" class="read-more">Read More →</a></div>
+      </div>
+      <div class="blog-card" data-reveal="up" data-delay="200">
+        <div class="blog-img"><img src="https://images.pexels.com/photos/1838640/pexels-photo-1838640.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Abuja property" loading="lazy"/><span class="blog-cat">Buying Guide</span></div>
+        <div class="blog-body"><div class="blog-date"><i class="far fa-calendar-alt" style="margin-right:5px"></i>Apr 22, 2025</div><h4>How to Choose the Right Property in Abuja for Your Budget</h4><p>Location, infrastructure, and developer reputation — what every property buyer in Abuja must consider before signing.</p><a href="blog-single.html" class="read-more">Read More →</a></div>
+      </div>
+      <div class="blog-card" data-reveal="up" data-delay="300">
+        <div class="blog-img"><img src="https://images.pexels.com/photos/1034662/pexels-photo-1034662.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Land banking" loading="lazy"/><span class="blog-cat">Land Banking</span></div>
+        <div class="blog-body"><div class="blog-date"><i class="far fa-calendar-alt" style="margin-right:5px"></i>Mar 15, 2025</div><h4>Understanding Land Banking: Nigeria's Quietly Powerful Wealth Strategy</h4><p>Land banking has quietly made millionaires across Nigeria. Here's how the strategy works and why it matters.</p><a href="blog-single.html" class="read-more">Read More →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ LOCATIONS ══════════════════════ -->
+<section id="locations" class="section section-alt">
+  <div class="container text-center" style="max-width:560px;margin:0 auto">
+    <span class="eyebrow" style="justify-content:center">Our Offices</span>
+    <h2 class="sec-head">We're Closer Than You Think</h2>
+    <p class="sec-sub" style="margin:0 auto">Walk into any of our offices across Nigeria to speak with a consultant in person.</p>
+  </div>
+  <div class="container">
+    <div class="loc-grid">
+      <div class="loc-card hq" data-reveal="up">
+        <div class="loc-img"><img src="https://images.pexels.com/photos/936722/pexels-photo-936722.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Mshel Homes HQ Abuja" loading="lazy"/></div>
+        <div class="loc-body">
+          <div class="loc-tag">🏢 Headquarters</div>
+          <h4>The Mshel Hub — Abuja HQ</h4>
+          <p>No. 2 Julius Adelusi Street, Guzape, Abuja, FCT — our flagship office where major decisions are made and dreams are structured.</p>
+          <div class="loc-contacts"><a href="tel:+2348077779287"><i class="fas fa-phone" style="color:var(--gold);width:16px"></i>+234 807 777 9287</a><a href="mailto:info@mshelhomes.com"><i class="fas fa-envelope" style="color:var(--gold);width:16px"></i>info@mshelhomes.com</a></div>
+          <div style="margin-top:20px"><a href="about.html#contact" class="btn btn-navy btn-sm">Book a Visit</a></div>
+        </div>
+      </div>
+      <div class="loc-card" data-reveal="up" data-delay="100">
+        <div class="loc-img"><img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Lagos Branch" loading="lazy"/></div>
+        <div class="loc-body"><div class="loc-tag">📍 Branch Office</div><h4>Lagos Branch</h4><p>Serving clients in Lagos with the full range of Mshel Homes property and investment services.</p><div class="loc-contacts"><a href="tel:+2349128500500"><i class="fas fa-phone" style="color:var(--gold);width:16px"></i>+234 912 850 0500</a></div></div>
+      </div>
+      <div class="loc-card" data-reveal="up" data-delay="200">
+        <div class="loc-img"><img src="https://images.pexels.com/photos/269077/pexels-photo-269077.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Kano Branch" loading="lazy"/></div>
+        <div class="loc-body"><div class="loc-tag">📍 Branch Office</div><h4>Kano Branch</h4><p>Premium real estate options for the commercial capital of Northern Nigeria.</p><div class="loc-contacts"><a href="tel:+2349030301100"><i class="fas fa-phone" style="color:var(--gold);width:16px"></i>+234 903 030 1100</a></div></div>
+      </div>
+      <div class="loc-card" data-reveal="up" data-delay="300">
+        <div class="loc-img"><img src="https://images.pexels.com/photos/1105766/pexels-photo-1105766.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Yola Branch" loading="lazy"/></div>
+        <div class="loc-body"><div class="loc-tag">📍 Branch Office</div><h4>Yola Branch</h4><p>Expanding access to quality real estate in Adamawa State and the North East.</p><div class="loc-contacts"><a href="tel:+2348074918900"><i class="fas fa-phone" style="color:var(--gold);width:16px"></i>+234 807 491 8900</a></div></div>
+      </div>
+      <div class="loc-card" data-reveal="up" data-delay="400">
+        <div class="loc-img"><img src="https://images.pexels.com/photos/1643384/pexels-photo-1643384.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Wuse Office" loading="lazy"/></div>
+        <div class="loc-body"><div class="loc-tag">📍 Liaison Office</div><h4>Wuse Office — Abuja</h4><p>A convenient satellite office in the heart of Abuja's business district.</p><div class="loc-contacts"><a href="tel:+2347018744444"><i class="fas fa-phone" style="color:var(--gold);width:16px"></i>+234 701 874 4444</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ EARN WITH US ══════════════════════ -->
+<section id="earn-cta">
+  <div class="earn-orb-1"></div><div class="earn-orb-2"></div>
+  <div class="container">
+    <div class="earn-layout">
+      <div data-reveal="left">
+        <span class="eyebrow">Earn with Us</span>
+        <h2>Turn Your Network<br/>Into Net Worth</h2>
+        <p>Become a Mshel Homes partner or referral agent and earn competitive commissions on every successful property sale you facilitate.</p>
+        <div class="earn-steps">
+          <div class="earn-step"><span class="step-num">1</span>Register Free</div>
+          <div class="earn-step"><span class="step-num">2</span>Refer Clients</div>
+          <div class="earn-step"><span class="step-num">3</span>Earn Commission</div>
+        </div>
+      </div>
+      <div class="earn-btns" data-reveal="right" data-delay="200">
+        <a href="about.html#contact" class="btn btn-gold btn-lg btn-block">✦ Join Now — It's Free</a>
+        <a href="about.html#contact" class="btn btn-outline-white btn-block">Learn More</a>
+        <p class="earn-trust">6,000+ clients already served.<br/>Join the Mshel family today.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ FOOTER ══════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="logo-png.webp" alt="Mshel Homes Logo"/>
+        <p>Own a Piece of the World. Nigeria's trusted real estate developer — delivering luxury estates, smart investments, and lifetime value since 2018.</p>
+        <div class="socials">
+          <a href="https://facebook.com" target="_blank" class="soc-icon soc-fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" class="soc-icon soc-ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="soc-icon soc-li" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" class="soc-icon soc-yt" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://tiktok.com" target="_blank" class="soc-icon soc-tt" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/2348077779287" target="_blank" class="soc-icon soc-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="ultra.html">Properties</a></li>
+          <li><a href="about.html#services">Services</a></li>
+          <li><a href="about.html#achievements">Achievements</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html#faq">FAQ</a></li>
+          <li><a href="career.html">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Properties</h5>
+        <ul>
+          <li><a href="ultra.html">Ultra Estates</a></li>
+          <li><a href="sites-services.html">Sites &amp; Services</a></li>
+          <li><a href="third-party.html">Third Party Sale</a></li>
+          <li><a href="#earn-cta">Earn with Us</a></li>
+          <li><a href="#">Staff Login</a></li>
+          <li><a href="#">Client Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact Us</h5>
+        <div class="fc-items">
+          <div class="fc-item"><span class="ico"><i class="fas fa-map-marker-alt"></i></span><p>The Mshel Hub, No. 2 Julius Adelusi Street, Guzape, Abuja.</p></div>
+          <div class="fc-item"><span class="ico"><i class="fas fa-envelope"></i></span><a href="mailto:info@mshelhomes.com">info@mshelhomes.com</a></div>
+          <div class="fc-item"><span class="ico"><i class="fas fa-phone"></i></span>
+            <div>
+              <p><a href="tel:+2348077779287">+234 807 777 9287</a></p>
+              <p><a href="tel:+2347018744444">+234 701 874 4444</a></p>
+              <p><a href="tel:+2349128500500">+234 912 850 0500</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-btm">
+      <p>© <span id="yr"></span> Mshel Homes. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+      <p>Crafted with ♥ for Nigeria's real estate future.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>

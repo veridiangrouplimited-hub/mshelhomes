@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Deployment Guide — Mshel Homes Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--gold:rgb(232,158,28);--navy:rgb(29,60,114);--navy-dk:rgb(16,34,68);--off:#f8f6f2;--border:#e2ddd5;--text:#1a1610;--mid:#4a4640;--muted:#8a857c}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Outfit',sans-serif;color:var(--text);background:var(--off);line-height:1.7}
+a{color:var(--navy)}
+code{font-family:'Courier New',monospace;background:rgba(29,60,114,.09);color:var(--navy-dk);padding:2px 7px;border-radius:4px;font-size:.85em}
+pre{font-family:'Courier New',monospace;background:#14213d;color:#e2e8f0;padding:22px 26px;border-radius:10px;overflow-x:auto;font-size:.87rem;line-height:1.65;margin:16px 0}
+pre code{background:none;color:inherit;padding:0}
+.header{background:linear-gradient(135deg,var(--navy-dk),var(--navy));color:#fff;padding:64px 40px;text-align:center}
+.header h1{font-family:'Playfair Display',serif;font-size:2.8rem;font-weight:700}
+.header h1 span{color:var(--gold)}
+.header p{margin-top:12px;color:rgba(255,255,255,.68);font-size:1.05rem}
+.wrap{max-width:900px;margin:0 auto;padding:56px 24px 96px}
+.toc{background:#fff;border:1.5px solid var(--border);border-left:4px solid var(--gold);border-radius:10px;padding:28px 32px;margin-bottom:56px}
+.toc h2{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--navy-dk);margin-bottom:16px}
+.toc ol{padding-left:20px}
+.toc li{margin-bottom:7px;font-size:.9rem}
+.toc a{color:var(--navy);text-decoration:none;font-weight:500}
+.toc a:hover{color:var(--gold)}
+.sec{margin-bottom:60px}
+.sec-title{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:700;color:var(--navy-dk);padding-bottom:12px;border-bottom:2px solid var(--gold);margin-bottom:24px;display:flex;align-items:center;gap:12px}
+.num{background:var(--gold);color:var(--navy-dk);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;font-family:'Outfit',sans-serif;font-weight:800;flex-shrink:0}
+h3{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);margin:28px 0 10px;font-weight:700}
+p{margin-bottom:14px;color:var(--mid);font-size:.93rem}
+ul,ol{padding-left:22px;margin-bottom:14px}
+li{margin-bottom:7px;font-size:.91rem;color:var(--mid)}
+.callout{background:rgba(232,158,28,.1);border-left:4px solid var(--gold);padding:16px 20px;border-radius:0 8px 8px 0;margin:20px 0;font-size:.88rem}
+.callout strong{color:var(--navy-dk)}
+.info{background:rgba(29,60,114,.07);border-left:4px solid var(--navy);padding:16px 20px;border-radius:0 8px 8px 0;margin:20px 0;font-size:.88rem}
+.file-tree{background:#14213d;color:#86efac;padding:20px 26px;border-radius:10px;font-family:'Courier New',monospace;font-size:.87rem;line-height:1.8;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:.88rem;margin:16px 0}
+thead tr{background:var(--navy-dk);color:#fff;text-align:left}
+th{padding:10px 14px}
+td{padding:10px 14px;border-bottom:1px solid var(--border)}
+tr:nth-child(even){background:#fff}
+footer{background:var(--navy-dk);color:rgba(255,255,255,.4);text-align:center;padding:24px;font-size:.8rem}
+footer span{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Mshel Homes <span>—</span> Deployment Guide</h1>
+  <p>Step-by-step instructions for deploying, customising, and maintaining your website v2.0</p>
+</div>
+
+<div class="wrap">
+
+  <!-- TOC -->
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#s1">Folder Structure &amp; Required Files</a></li>
+      <li><a href="#s2">Deploy on Netlify (Recommended — Free)</a></li>
+      <li><a href="#s3">Deploy on Vercel</a></li>
+      <li><a href="#s4">Deploy on GitHub Pages</a></li>
+      <li><a href="#s5">Deploy on cPanel / Traditional Hosting</a></li>
+      <li><a href="#s6">Connecting a Custom Domain</a></li>
+      <li><a href="#s7">Testing Responsiveness</a></li>
+      <li><a href="#s8">Replacing Placeholder Images</a></li>
+      <li><a href="#s9">Updating Brand Colors</a></li>
+      <li><a href="#s10">Updating Contact Details</a></li>
+      <li><a href="#s11">SEO Checklist</a></li>
+      <li><a href="#s12">Maintenance &amp; Editing Guide</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <div class="sec" id="s1">
+    <div class="sec-title"><span class="num">1</span>Folder Structure &amp; Required Files</div>
+    <p>Your complete website consists of the following files. Keep all files in the <strong>same root folder</strong> — do not nest them in subdirectories.</p>
+    <div class="file-tree">mshel-homes/
+├── index.html           ← Homepage
+├── ultra.html           ← Ultra Estates sub-page
+├── sites-services.html  ← Sites &amp; Services sub-page
+├── third-party.html     ← Third Party Sale sub-page
+├── style.css            ← All styles (shared across all pages)
+├── script.js            ← All JavaScript (shared across all pages)
+├── logo-png.webp        ← Company logo — must stay in root
+└── deployment-guide.html← This file (not needed on live site)</div>
+    <div class="callout"><strong>Important:</strong> The logo file <code>logo-png.webp</code> must remain in the same folder as all HTML files. If you rename it, update every <code>&lt;img src="logo-png.webp"&gt;</code> reference across all four HTML files.</div>
+  </div>
+
+  <!-- 2 -->
+  <div class="sec" id="s2">
+    <div class="sec-title"><span class="num">2</span>Deploy on Netlify <span style="background:rgba(34,197,94,.15);color:#166534;font-size:.72rem;font-weight:700;padding:3px 12px;border-radius:99px;margin-left:8px;font-family:'Outfit',sans-serif">Recommended — Free</span></div>
+    <h3>Option A: Drag &amp; Drop (Fastest — 60 seconds)</h3>
+    <ol>
+      <li>Go to <a href="https://netlify.com" target="_blank">netlify.com</a> and create a free account.</li>
+      <li>From your dashboard, click <strong>Add new site → Deploy manually</strong>.</li>
+      <li>Drag your entire <code>mshel-homes/</code> folder into the upload area.</li>
+      <li>Netlify deploys instantly and provides a URL like <code>https://mshel-homes.netlify.app</code>.</li>
+      <li>To update: drag the folder again — a new deployment is created automatically.</li>
+    </ol>
+    <h3>Option B: GitHub Auto-Deploy (Best for ongoing updates)</h3>
+    <ol>
+      <li>Push your project to a GitHub repository (see Section 4 for Git setup).</li>
+      <li>In Netlify: <strong>Add new site → Import from Git</strong>.</li>
+      <li>Select your repository. Leave all build settings <strong>blank</strong> — no build command needed.</li>
+      <li>Click <strong>Deploy site</strong>. Every push to GitHub auto-redeploys.</li>
+    </ol>
+    <div class="info"><strong>Netlify Free Tier:</strong> 100 GB bandwidth/month · Unlimited deploys · Automatic HTTPS · Global CDN · Form handling — all included free.</div>
+  </div>
+
+  <!-- 3 -->
+  <div class="sec" id="s3">
+    <div class="sec-title"><span class="num">3</span>Deploy on Vercel</div>
+    <ol>
+      <li>Go to <a href="https://vercel.com" target="_blank">vercel.com</a> and sign in with GitHub.</li>
+      <li>Click <strong>Add New → Project</strong>, then import your GitHub repo.</li>
+      <li>On the config screen: set <strong>Framework Preset</strong> to <strong>Other</strong>. No build command needed.</li>
+      <li>Click <strong>Deploy</strong>. A <code>.vercel.app</code> URL is provisioned instantly.</li>
+    </ol>
+    <h3>Via Vercel CLI</h3>
+    <pre><code>npm install -g vercel
+cd mshel-homes
+vercel          # Follow prompts to link account and deploy</code></pre>
+  </div>
+
+  <!-- 4 -->
+  <div class="sec" id="s4">
+    <div class="sec-title"><span class="num">4</span>Deploy on GitHub Pages</div>
+    <h3>Step 1 — Initialise Git and push</h3>
+    <pre><code>git init
+git add .
+git commit -m "Initial commit — Mshel Homes website"
+git remote add origin https://github.com/YOUR_USERNAME/mshel-homes.git
+git branch -M main
+git push -u origin main</code></pre>
+    <h3>Step 2 — Enable GitHub Pages</h3>
+    <ol>
+      <li>Go to your repo → <strong>Settings → Pages</strong>.</li>
+      <li>Under <strong>Source</strong>, select <strong>Deploy from a branch → main → / (root)</strong>.</li>
+      <li>Click <strong>Save</strong>. Site goes live at <code>https://YOUR_USERNAME.github.io/mshel-homes/</code>.</li>
+    </ol>
+    <div class="callout"><strong>Note:</strong> Ensure <code>index.html</code> is at the <strong>root</strong> of your repo — not in a subfolder.</div>
+  </div>
+
+  <!-- 5 -->
+  <div class="sec" id="s5">
+    <div class="sec-title"><span class="num">5</span>Deploy on cPanel / Traditional Hosting</div>
+    <h3>Method A: File Manager (Browser Upload)</h3>
+    <ol>
+      <li>Log into your hosting control panel → open <strong>File Manager</strong>.</li>
+      <li>Navigate to <strong>public_html</strong>.</li>
+      <li>Delete or back up existing site content.</li>
+      <li>Click <strong>Upload</strong> and upload all files: <code>index.html</code>, <code>ultra.html</code>, <code>sites-services.html</code>, <code>third-party.html</code>, <code>style.css</code>, <code>script.js</code>, <code>logo-png.webp</code>.</li>
+      <li>Site is immediately live at your domain.</li>
+    </ol>
+    <h3>Method B: FTP with FileZilla</h3>
+    <ol>
+      <li>Download <a href="https://filezilla-project.org/" target="_blank">FileZilla</a> (free).</li>
+      <li>Get FTP credentials from cPanel → <strong>FTP Accounts</strong>.</li>
+      <li>Connect: Host / Username / Password / Port 21 (FTP) or 22 (SFTP).</li>
+      <li>Navigate to <code>public_html/</code> in the right panel, drag files from your computer.</li>
+    </ol>
+  </div>
+
+  <!-- 6 -->
+  <div class="sec" id="s6">
+    <div class="sec-title"><span class="num">6</span>Connecting a Custom Domain</div>
+    <h3>For Netlify / Vercel</h3>
+    <ol>
+      <li>In your dashboard → <strong>Domain Settings → Add custom domain</strong>.</li>
+      <li>Enter <code>mshelhomes.com</code> and follow the DNS instructions.</li>
+      <li>In your domain registrar (Namecheap, GoDaddy, etc.), add the provided <strong>A Record</strong> and/or <strong>CNAME</strong>.</li>
+      <li>DNS propagates in 10 min–48 hours. HTTPS is provisioned automatically.</li>
+    </ol>
+    <h3>For cPanel Hosting</h3>
+    <ol>
+      <li>Point your domain's <strong>Name Servers</strong> to your host's nameservers (in welcome email).</li>
+      <li>In cPanel → <strong>Addon Domains</strong> → link the domain.</li>
+      <li>Enable <strong>Free SSL (Let's Encrypt)</strong> under <strong>SSL/TLS</strong> in cPanel.</li>
+    </ol>
+  </div>
+
+  <!-- 7 -->
+  <div class="sec" id="s7">
+    <div class="sec-title"><span class="num">7</span>Testing Responsiveness</div>
+    <h3>Chrome/Firefox DevTools</h3>
+    <ol>
+      <li>Open your site in Chrome or Firefox.</li>
+      <li>Press <kbd>F12</kbd> → click the <strong>device toggle icon</strong> (phone/tablet).</li>
+      <li>Test these breakpoints: <code>375px</code> (iPhone SE), <code>393px</code> (iPhone 14 Pro), <code>820px</code> (iPad Air), <code>1440px</code> (Desktop).</li>
+    </ol>
+    <h3>Online Tools</h3>
+    <ul>
+      <li><a href="https://responsivedesignchecker.com" target="_blank">responsivedesignchecker.com</a> — Multi-screen preview</li>
+      <li><a href="https://pagespeed.web.dev" target="_blank">pagespeed.web.dev</a> — Performance scoring</li>
+      <li><a href="https://browserstack.com" target="_blank">BrowserStack</a> — Real device testing (paid)</li>
+    </ul>
+    <div class="callout"><strong>CSS Breakpoints in style.css:</strong> <code>1100px</code> (large tablet) → <code>900px</code> (tablet) → <code>768px</code> (mobile) → <code>480px</code> (small mobile). Adjust the <code>@media</code> queries at the bottom of <code>style.css</code> to change them.</div>
+  </div>
+
+  <!-- 8 -->
+  <div class="sec" id="s8">
+    <div class="sec-title"><span class="num">8</span>Replacing Placeholder Images</div>
+    <p>All placeholder images use <strong>Pexels CDN URLs</strong>. To replace with real Mshel Homes photography:</p>
+    <h3>Recommended Image Sizes</h3>
+    <table>
+      <thead><tr><th>Usage</th><th>Recommended Size</th><th>Format</th></tr></thead>
+      <tbody>
+        <tr><td>Hero backgrounds</td><td>1920 × 1080px</td><td>.webp or .jpg</td></tr>
+        <tr><td>Sub-page heroes</td><td>1920 × 900px</td><td>.webp or .jpg</td></tr>
+        <tr><td>Property cards / listings</td><td>800 × 550px</td><td>.webp or .jpg</td></tr>
+        <tr><td>About section images</td><td>900 × 650px</td><td>.webp or .jpg</td></tr>
+        <tr><td>Blog thumbnails</td><td>700 × 450px</td><td>.webp or .jpg</td></tr>
+        <tr><td>Location cards</td><td>700 × 420px</td><td>.webp or .jpg</td></tr>
+      </tbody>
+    </table>
+    <h3>Step-by-Step Replacement</h3>
+    <ol>
+      <li>Compress all images using <a href="https://squoosh.app" target="_blank">squoosh.app</a> (free) — target under 200KB per image.</li>
+      <li>Place images in an <code>images/</code> subfolder inside your project root.</li>
+      <li>Open each HTML file in a text editor and use <strong>Find &amp; Replace</strong> (<kbd>Ctrl+H</kbd>) to replace Pexels URLs:
+        <pre><code>&lt;!-- BEFORE --&gt;
+src="https://images.pexels.com/photos/1396122/..."
+
+&lt;!-- AFTER --&gt;
+src="images/hero-background.jpg"</code></pre>
+      </li>
+      <li>For the hero background (set in <code>index.html</code> as an inline style), find and replace the <code>background-image</code> URL in the <code>.hero-bg</code> style. For sub-page heroes, update the <code>background-image</code> in each sub-page's <code>.sub-hero-bg</code> style attribute.</li>
+    </ol>
+  </div>
+
+  <!-- 9 -->
+  <div class="sec" id="s9">
+    <div class="sec-title"><span class="num">9</span>Updating Brand Colors</div>
+    <p>All colors are controlled via <strong>CSS Variables</strong> in the <code>:root</code> block at the top of <code>style.css</code>. Changing two values updates the entire site:</p>
+    <pre><code>/* style.css — top of file */
+:root {
+  --gold:     rgb(232, 158, 28);   /* ← Primary accent color */
+  --gold-dk:  rgb(185, 122, 8);    /* ← Darker primary (hover states) */
+  --gold-lt:  rgba(232, 158, 28, 0.13); /* ← Light tint of primary */
+
+  --navy:     rgb(29, 60, 114);    /* ← Secondary / base color */
+  --navy-dk:  rgb(16, 34, 68);     /* ← Dark variant of secondary */
+  --navy-md:  rgb(22, 46, 90);     /* ← Mid variant of secondary */
+}</code></pre>
+    <div class="callout"><strong>Example:</strong> To change gold to emerald green, replace <code>rgb(232,158,28)</code> with <code>rgb(16,163,74)</code>. Every button, badge, accent line, and CTA updates automatically across all pages.</div>
+  </div>
+
+  <!-- 10 -->
+  <div class="sec" id="s10">
+    <div class="sec-title"><span class="num">10</span>Updating Contact Details</div>
+    <p>Use <strong>Find &amp; Replace All</strong> (<kbd>Ctrl+H</kbd>) in your editor across all HTML files to update:</p>
+    <table>
+      <thead><tr><th>Find This</th><th>Replace With</th><th>Files to Update</th></tr></thead>
+      <tbody>
+        <tr><td><code>info@mshelhomes.com</code></td><td>Your live email</td><td>All HTML files</td></tr>
+        <tr><td><code>+2348077779287</code></td><td>Updated phone</td><td>All HTML files</td></tr>
+        <tr><td><code>Julius Adelusi Street</code></td><td>Updated address</td><td>All HTML files</td></tr>
+        <tr><td><code>href="#"</code> (social links)</td><td>Real social URLs</td><td>All HTML files</td></tr>
+      </tbody>
+    </table>
+    <h3>Activating the Inspection Form</h3>
+    <p>The form currently simulates a submission. To receive real emails, integrate one of:</p>
+    <ul>
+      <li><strong>Netlify Forms:</strong> Add <code>netlify</code> attribute to the form tag. Submissions appear in your Netlify dashboard — no backend needed.</li>
+      <li><strong>Formspree.io:</strong> Free service — create account, get endpoint URL, set it as form <code>action</code>.</li>
+      <li><strong>EmailJS:</strong> Send emails directly from browser JS. See <a href="https://emailjs.com" target="_blank">emailjs.com</a> for setup (free tier available).</li>
+    </ul>
+  </div>
+
+  <!-- 11 -->
+  <div class="sec" id="s11">
+    <div class="sec-title"><span class="num">11</span>SEO Checklist</div>
+    <ul>
+      <li>✅ <strong>Meta title</strong> set on all pages — unique per page</li>
+      <li>✅ <strong>Meta description</strong> set on all pages — keyword-rich, under 160 chars</li>
+      <li>✅ <strong>Open Graph tags</strong> included for social sharing</li>
+      <li>✅ Proper <strong>heading hierarchy</strong> — H1 → H2 → H3</li>
+      <li>✅ All images have descriptive <strong>alt text</strong></li>
+      <li>✅ Semantic HTML5 elements throughout</li>
+      <li>⬜ Submit sitemap at <a href="https://search.google.com/search-console" target="_blank">Google Search Console</a></li>
+      <li>⬜ Create <code>sitemap.xml</code> at <a href="https://xml-sitemaps.com" target="_blank">xml-sitemaps.com</a> and upload to root folder</li>
+      <li>⬜ Add Google Analytics 4 tracking script before <code>&lt;/head&gt;</code> on all pages</li>
+      <li>⬜ Add <code>robots.txt</code> to root folder (allow all crawlers)</li>
+      <li>⬜ Test page speed at <a href="https://pagespeed.web.dev" target="_blank">pagespeed.web.dev</a> and optimise images</li>
+    </ul>
+  </div>
+
+  <!-- 12 -->
+  <div class="sec" id="s12">
+    <div class="sec-title"><span class="num">12</span>Maintenance &amp; Editing Guide</div>
+    <h3>Adding New Properties</h3>
+    <p>On any sub-page (<code>ultra.html</code>, <code>sites-services.html</code>, <code>third-party.html</code>), duplicate an existing <code>.lc</code> (listing card) block inside the <code>.listing-grid</code> div and update the image, title, description, chips, and price.</p>
+
+    <h3>Adding New Blog Posts</h3>
+    <p>On <code>index.html</code>, duplicate a <code>.blog-card</code> block inside <code>.blog-grid</code> and update the image URL, category, date, title, excerpt, and Read More link.</p>
+
+    <h3>Adding New FAQs</h3>
+    <p>In <code>index.html</code>, duplicate a <code>.faq-item</code> block and update the question text in <code>.faq-q</code> and answer text in <code>.faq-inner</code>. The accordion JavaScript activates automatically for all items.</p>
+
+    <h3>Adding New Office Locations</h3>
+    <p>In <code>index.html</code>, duplicate a <code>.loc-card</code> block inside <code>.loc-grid</code> and update the image, location tag, name, address, and phone number.</p>
+
+    <h3>Adding New Testimonials</h3>
+    <p>In <code>index.html</code>, duplicate a <code>.test-card</code> inside <code>#testTrack</code>. The slider script auto-recalculates total slides including the new card.</p>
+
+    <h3>Adding a New Sub-Page</h3>
+    <p>Copy <code>ultra.html</code> as your template, rename it (e.g. <code>career.html</code>), update the hero background URL, title, breadcrumb, and content sections. Then add a link to it in the navigation on all existing pages.</p>
+
+    <div class="callout"><strong>Annual SSL renewal:</strong> If on cPanel hosting, check your SSL certificate expiry date annually under <em>SSL/TLS</em> and renew before it lapses. Netlify and Vercel renew SSL automatically.</div>
+    <div class="info"><strong>Version control tip:</strong> Create a dated ZIP backup of your project folder before making any major changes. Store backups in a cloud drive (Google Drive, Dropbox) for easy restoration.</div>
+  </div>
+
+</div><!-- /wrap -->
+
+<footer>
+  Mshel Homes Deployment Guide v2.0 · <span>mshelhomes.com</span> · <span>Own a Piece of the World</span>
+</footer>
+</body>
+</html>

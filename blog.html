@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Blog &amp; Market Insights | Mshel Homes</title>
+<meta name="description" content="Real estate news, market insights, investment tips, and property guides from Nigeria's leading real estate developer — Mshel Homes."/>
+<link rel="icon" href="logo-png.webp"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="pgbar"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><img src="logo-png.webp" alt="Mshel Homes"/></a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item">
+        <a href="about.html" class="nav-link">About <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="about.html"><span class="dd-icon">🏢</span>About Us</a>
+          <a href="about.html#achievements"><span class="dd-icon">🏆</span>Achievements</a>
+          <a href="about.html#services"><span class="dd-icon">⚙️</span>Services</a>
+          <a href="about.html#faq"><span class="dd-icon">❓</span>FAQ</a>
+          <a href="about.html#contact"><span class="dd-icon">✉️</span>Contact</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="ultra.html" class="nav-link">Properties <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="ultra.html"><span class="dd-icon">💎</span>Ultra Estates</a>
+          <a href="sites-services.html"><span class="dd-icon">🌱</span>Sites &amp; Services</a>
+          <a href="third-party.html"><span class="dd-icon">🔑</span>Third Party Sale</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="index.html#locations" class="nav-link">Our Offices <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Lagos</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Kano</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Yola</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Wuse</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li class="nav-item"><a href="career.html" class="nav-link">Career</a></li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Login <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#"><span class="dd-icon">👤</span>Staff Login</a>
+          <a href="#"><span class="dd-icon">🏠</span>Client Login</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <a href="about.html#contact" class="btn btn-outline-white btn-sm">Book Inspection</a>
+      <a href="index.html#earn-cta" class="earn-pill">✦ Earn with Us</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob-overlay" id="mobOverlay"></div>
+<nav class="mob-nav" id="mobNav">
+  <div class="mob-header"><img src="logo-png.webp" alt="Mshel Homes"/><button class="mob-close" id="mobClose">✕</button></div>
+  <div class="mob-links">
+    <div class="mob-item"><a href="index.html" class="mob-row" style="display:block">Home</a></div>
+    <div class="mob-item"><a href="about.html" class="mob-row" style="display:block">About</a></div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sp')">Properties <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sp"><a href="ultra.html">Ultra</a><a href="sites-services.html">Sites &amp; Services</a><a href="third-party.html">Third Party</a></div>
+    </div>
+    <div class="mob-item"><a href="blog.html" class="mob-row" style="display:block">Blog</a></div>
+    <div class="mob-item"><a href="career.html" class="mob-row" style="display:block">Career</a></div>
+  </div>
+  <div class="mob-footer">
+    <a href="index.html#earn-cta" class="btn btn-gold btn-block">✦ Earn with Us</a>
+    <a href="about.html#contact" class="btn btn-outline-white btn-block">Book Inspection</a>
+  </div>
+</nav>
+
+<!-- BLOG HERO -->
+<section class="sub-hero" style="height:420px">
+  <div class="sub-hero-bg" style="background-image:url('https://images.pexels.com/photos/534151/pexels-photo-534151.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+  <div class="sub-hero-ov"></div>
+  <div class="container sub-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="cur">Blog</span></div>
+    <span class="eyebrow">Market Insights</span>
+    <h1>The Real Estate Pulse</h1>
+    <p>Investment tips, market reports, buying guides, and property news from Nigeria's premier real estate developer.</p>
+    <div class="blog-hero-search">
+      <input type="text" id="blogSearch" placeholder="Search articles…" oninput="filterBlog(this.value)"/>
+      <button class="btn btn-gold" onclick="filterBlog(document.getElementById('blogSearch').value)"><i class="fas fa-search"></i> Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section style="background:var(--white);padding:28px 0;border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="blog-cats">
+      <button class="btn btn-navy btn-sm" onclick="filterCat('all',this)">All Articles</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterCat('investment',this)">Investment</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterCat('buying',this)">Buying Guide</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterCat('land',this)">Land Banking</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterCat('market',this)">Market Report</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterCat('tips',this)">Property Tips</button>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="section">
+  <div class="container">
+    <div class="blog-listing-grid">
+
+      <!-- Main posts -->
+      <div class="blog-main-list" id="blogList">
+
+        <a href="blog-single.html" class="blog-row-card" data-cat="investment" data-reveal="up">
+          <div class="brc-img"><img src="https://images.pexels.com/photos/534151/pexels-photo-534151.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Real estate investment" loading="lazy"/><span class="brc-cat">Investment</span></div>
+          <div class="brc-body">
+            <div class="brc-meta"><span><i class="far fa-calendar-alt"></i> May 10, 2025</span><span><i class="far fa-clock"></i> 5 min read</span></div>
+            <h3>Why Real Estate Remains One of the Safest Investments in Nigeria</h3>
+            <p>As global markets fluctuate, Nigerian land and property continue to deliver consistent long-term gains for patient investors. Here's what the data says and why smart money keeps flowing into real estate.</p>
+            <span class="read-more" style="color:var(--gold-dk);font-weight:700;display:inline-flex;align-items:center;gap:6px">Read Article <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="blog-single.html" class="blog-row-card" data-cat="buying" data-reveal="up" data-delay="100">
+          <div class="brc-img"><img src="https://images.pexels.com/photos/1838640/pexels-photo-1838640.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Abuja property" loading="lazy"/><span class="brc-cat">Buying Guide</span></div>
+          <div class="brc-body">
+            <div class="brc-meta"><span><i class="far fa-calendar-alt"></i> Apr 22, 2025</span><span><i class="far fa-clock"></i> 7 min read</span></div>
+            <h3>How to Choose the Right Property in Abuja for Your Budget</h3>
+            <p>Location, infrastructure, and developer reputation — what every property buyer in Abuja must consider before signing. A practical, no-fluff guide for first-time and experienced buyers alike.</p>
+            <span class="read-more" style="color:var(--gold-dk);font-weight:700;display:inline-flex;align-items:center;gap:6px">Read Article <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="blog-single.html" class="blog-row-card" data-cat="land" data-reveal="up" data-delay="200">
+          <div class="brc-img"><img src="https://images.pexels.com/photos/1034662/pexels-photo-1034662.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Land banking" loading="lazy"/><span class="brc-cat">Land Banking</span></div>
+          <div class="brc-body">
+            <div class="brc-meta"><span><i class="far fa-calendar-alt"></i> Mar 15, 2025</span><span><i class="far fa-clock"></i> 6 min read</span></div>
+            <h3>Understanding Land Banking: Nigeria's Quietly Powerful Wealth Strategy</h3>
+            <p>Land banking has quietly made millionaires across Nigeria. Here's how the strategy works, the risks to know, and why Mshel Homes is the right partner for it.</p>
+            <span class="read-more" style="color:var(--gold-dk);font-weight:700;display:inline-flex;align-items:center;gap:6px">Read Article <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="blog-single.html" class="blog-row-card" data-cat="tips" data-reveal="up">
+          <div class="brc-img"><img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Property inspection" loading="lazy"/><span class="brc-cat">Property Tips</span></div>
+          <div class="brc-body">
+            <div class="brc-meta"><span><i class="far fa-calendar-alt"></i> Feb 8, 2025</span><span><i class="far fa-clock"></i> 4 min read</span></div>
+            <h3>What to Know Before Booking a Property Inspection in Nigeria</h3>
+            <p>A site inspection can make or break a property decision. Here's a practical checklist of what to look for, ask about, and verify before you commit to any purchase.</p>
+            <span class="read-more" style="color:var(--gold-dk);font-weight:700;display:inline-flex;align-items:center;gap:6px">Read Article <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="blog-single.html" class="blog-row-card" data-cat="market" data-reveal="up" data-delay="100">
+          <div class="brc-img"><img src="https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Market report" loading="lazy"/><span class="brc-cat">Market Report</span></div>
+          <div class="brc-body">
+            <div class="brc-meta"><span><i class="far fa-calendar-alt"></i> Jan 20, 2025</span><span><i class="far fa-clock"></i> 8 min read</span></div>
+            <h3>Nigerian Real Estate Market Outlook 2025: Key Trends and Opportunities</h3>
+            <p>Our annual market report breaks down the key trends shaping Nigerian property in 2025 — from Abuja's expanding suburbs to Lagos' evolving investment corridors.</p>
+            <span class="read-more" style="color:var(--gold-dk);font-weight:700;display:inline-flex;align-items:center;gap:6px">Read Article <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="blog-single.html" class="blog-row-card" data-cat="investment" data-reveal="up" data-delay="200">
+          <div class="brc-img"><img src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Trusted developer" loading="lazy"/><span class="brc-cat">Investment</span></div>
+          <div class="brc-body">
+            <div class="brc-meta"><span><i class="far fa-calendar-alt"></i> Dec 5, 2024</span><span><i class="far fa-clock"></i> 5 min read</span></div>
+            <h3>Benefits of Buying from a Trusted Real Estate Developer in Nigeria</h3>
+            <p>Developer reputation is the single most important factor in any property purchase decision. Here's why choosing a trusted developer like Mshel Homes protects your investment.</p>
+            <span class="read-more" style="color:var(--gold-dk);font-weight:700;display:inline-flex;align-items:center;gap:6px">Read Article <i class="fas fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+      </div><!-- /blog-main-list -->
+
+      <!-- SIDEBAR -->
+      <aside class="blog-sidebar">
+        <div class="sidebar-widget">
+          <h4>Recent Posts</h4>
+          <ul class="sidebar-recent">
+            <li><div class="sr-thumb"><img src="https://images.pexels.com/photos/534151/pexels-photo-534151.jpeg?auto=compress&cs=tinysrgb&w=120" alt="" loading="lazy"/></div><div class="sr-text"><h6><a href="blog-single.html">Why Real Estate Remains Nigeria's Safest Investment</a></h6><span>May 10, 2025</span></div></li>
+            <li><div class="sr-thumb"><img src="https://images.pexels.com/photos/1838640/pexels-photo-1838640.jpeg?auto=compress&cs=tinysrgb&w=120" alt="" loading="lazy"/></div><div class="sr-text"><h6><a href="blog-single.html">How to Choose the Right Property in Abuja</a></h6><span>Apr 22, 2025</span></div></li>
+            <li><div class="sr-thumb"><img src="https://images.pexels.com/photos/1034662/pexels-photo-1034662.jpeg?auto=compress&cs=tinysrgb&w=120" alt="" loading="lazy"/></div><div class="sr-text"><h6><a href="blog-single.html">Understanding Land Banking in Nigeria</a></h6><span>Mar 15, 2025</span></div></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4>Categories</h4>
+          <div class="tag-cloud">
+            <span class="tag" onclick="filterCat('investment',null)">Investment (12)</span>
+            <span class="tag" onclick="filterCat('buying',null)">Buying Guide (8)</span>
+            <span class="tag" onclick="filterCat('land',null)">Land Banking (6)</span>
+            <span class="tag" onclick="filterCat('market',null)">Market Report (5)</span>
+            <span class="tag" onclick="filterCat('tips',null)">Property Tips (9)</span>
+          </div>
+        </div>
+
+        <div class="sidebar-widget" style="background:var(--navy-dk);border-radius:var(--r-lg);padding:28px">
+          <h4 style="color:var(--gold);border-bottom-color:var(--gold)">Book Free Inspection</h4>
+          <p style="color:rgba(255,255,255,.6);font-size:.85rem;margin-bottom:20px">Ready to invest? Let our experts guide you to the right property.</p>
+          <a href="about.html#contact" class="btn btn-gold btn-block">Book Now →</a>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4>Popular Tags</h4>
+          <div class="tag-cloud">
+            <span class="tag">Abuja</span><span class="tag">Lagos</span><span class="tag">Land</span>
+            <span class="tag">Investment</span><span class="tag">ROI</span><span class="tag">Gated Estate</span>
+            <span class="tag">Lekki</span><span class="tag">Kano</span><span class="tag">Nigeria Property</span>
+            <span class="tag">Flexible Payment</span><span class="tag">Land Banking</span>
+          </div>
+        </div>
+      </aside>
+    </div><!-- /blog-listing-grid -->
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <span style="color:var(--text-muted);padding:0 4px">…</span>
+      <button class="page-btn">8</button>
+      <button class="page-btn" style="width:auto;padding:0 16px">Next <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="logo-png.webp" alt="Mshel Homes Logo"/>
+        <p>Own a Piece of the World. Nigeria's trusted real estate developer since 2018.</p>
+        <div class="socials">
+          <a href="https://facebook.com" target="_blank" class="soc-icon soc-fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" class="soc-icon soc-ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="soc-icon soc-li" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" class="soc-icon soc-yt" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://tiktok.com" target="_blank" class="soc-icon soc-tt" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/2348077779287" target="_blank" class="soc-icon soc-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Explore</h5><ul><li><a href="about.html">About Us</a></li><li><a href="ultra.html">Properties</a></li><li><a href="blog.html">Blog</a></li><li><a href="career.html">Careers</a></li><li><a href="about.html#faq">FAQ</a></li></ul></div>
+      <div class="footer-col"><h5>Properties</h5><ul><li><a href="ultra.html">Ultra Estates</a></li><li><a href="sites-services.html">Sites &amp; Services</a></li><li><a href="third-party.html">Third Party Sale</a></li><li><a href="index.html#earn-cta">Earn with Us</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><div class="fc-items">
+        <div class="fc-item"><span class="ico"><i class="fas fa-map-marker-alt"></i></span><p>The Mshel Hub, Guzape, Abuja.</p></div>
+        <div class="fc-item"><span class="ico"><i class="fas fa-envelope"></i></span><a href="mailto:info@mshelhomes.com">info@mshelhomes.com</a></div>
+        <div class="fc-item"><span class="ico"><i class="fas fa-phone"></i></span><a href="tel:+2348077779287">+234 807 777 9287</a></div>
+      </div></div>
+    </div>
+    <div class="footer-btm"><p>© <span id="yr"></span> Mshel Homes. All rights reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p></div>
+  </div>
+</footer>
+
+<button id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+<script>
+function filterCat(cat, btn) {
+  const cards = document.querySelectorAll('.blog-row-card');
+  cards.forEach(c => { c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'grid' : 'none'; });
+  if (btn) {
+    document.querySelectorAll('.blog-cats button').forEach(b => { b.classList.remove('btn-navy'); b.classList.add('btn-outline-gold'); });
+    btn.classList.remove('btn-outline-gold'); btn.classList.add('btn-navy');
+  }
+}
+function filterBlog(val) {
+  const q = val.toLowerCase();
+  document.querySelectorAll('.blog-row-card').forEach(c => {
+    const txt = c.querySelector('h3')?.textContent.toLowerCase() + ' ' + c.querySelector('p')?.textContent.toLowerCase();
+    c.style.display = (!q || txt.includes(q)) ? 'grid' : 'none';
+  });
+}
+</script>
+</body>
+</html>

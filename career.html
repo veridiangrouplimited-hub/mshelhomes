@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Careers at Mshel Homes | Join Our Team</title>
+<meta name="description" content="Build your career at Mshel Homes — Nigeria's fastest-growing real estate company. Explore open roles, benefits, and our workplace culture."/>
+<link rel="icon" href="logo-png.webp"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="pgbar"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><img src="logo-png.webp" alt="Mshel Homes"/></a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item">
+        <a href="about.html" class="nav-link">About <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="about.html"><span class="dd-icon">🏢</span>About Us</a>
+          <a href="about.html#achievements"><span class="dd-icon">🏆</span>Achievements</a>
+          <a href="about.html#services"><span class="dd-icon">⚙️</span>Services</a>
+          <a href="about.html#faq"><span class="dd-icon">❓</span>FAQ</a>
+          <a href="about.html#contact"><span class="dd-icon">✉️</span>Contact</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="ultra.html" class="nav-link">Properties <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="ultra.html"><span class="dd-icon">💎</span>Ultra Estates</a>
+          <a href="sites-services.html"><span class="dd-icon">🌱</span>Sites &amp; Services</a>
+          <a href="third-party.html"><span class="dd-icon">🔑</span>Third Party Sale</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="index.html#locations" class="nav-link">Our Offices <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Lagos</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Kano</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Yola</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Wuse</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+      <li class="nav-item"><a href="career.html" class="nav-link active">Career</a></li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Login <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#"><span class="dd-icon">👤</span>Staff Login</a>
+          <a href="#"><span class="dd-icon">🏠</span>Client Login</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <a href="about.html#contact" class="btn btn-outline-white btn-sm">Book Inspection</a>
+      <a href="index.html#earn-cta" class="earn-pill">✦ Earn with Us</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob-overlay" id="mobOverlay"></div>
+<nav class="mob-nav" id="mobNav">
+  <div class="mob-header"><img src="logo-png.webp" alt="Mshel Homes"/><button class="mob-close" id="mobClose">✕</button></div>
+  <div class="mob-links">
+    <div class="mob-item"><a href="index.html" class="mob-row" style="display:block">Home</a></div>
+    <div class="mob-item"><a href="about.html" class="mob-row" style="display:block">About</a></div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sp')">Properties <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sp"><a href="ultra.html">Ultra</a><a href="sites-services.html">Sites &amp; Services</a><a href="third-party.html">Third Party</a></div>
+    </div>
+    <div class="mob-item"><a href="blog.html" class="mob-row" style="display:block">Blog</a></div>
+    <div class="mob-item"><a href="career.html" class="mob-row" style="display:block">Career</a></div>
+  </div>
+  <div class="mob-footer">
+    <a href="index.html#earn-cta" class="btn btn-gold btn-block">✦ Earn with Us</a>
+    <a href="about.html#contact" class="btn btn-outline-white btn-block">Book Inspection</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="sub-hero">
+  <div class="sub-hero-bg" style="background-image:url('https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+  <div class="sub-hero-ov"></div>
+  <div class="container sub-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="cur">Careers</span></div>
+    <span class="eyebrow">Join Our Team</span>
+    <h1>Build Your Future<br/>with Mshel Homes</h1>
+    <p>We're always looking for talented, passionate, and driven individuals to join Nigeria's fastest-growing real estate company. Your career — and your clients' dreams — start here.</p>
+    <div class="sub-btns">
+      <a href="#open-roles" class="btn btn-gold btn-lg">View Open Roles ↓</a>
+      <a href="#apply" class="btn btn-outline-white btn-lg">Apply Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section style="background:var(--navy);padding:0">
+  <div class="container">
+    <div class="stats-row" style="grid-template-columns:repeat(4,1fr)">
+      <div class="stat-col"><span class="stat-num" data-count="400" data-suf="+">0</span><span class="stat-lbl">Team Members</span></div>
+      <div class="stat-col"><span class="stat-num" data-count="5" data-suf=" Cities">0</span><span class="stat-lbl">Office Locations</span></div>
+      <div class="stat-col"><span class="stat-num" data-count="7" data-suf=" Years">0</span><span class="stat-lbl">In Business</span></div>
+      <div class="stat-col"><span class="stat-num" data-count="30" data-suf="+">0</span><span class="stat-lbl">Open Positions</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY JOIN US -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
+      <div data-reveal="left">
+        <span class="eyebrow">Why Mshel Homes?</span>
+        <h2 class="sec-head">More Than a Job. A Movement.</h2>
+        <p class="sec-sub" style="margin-bottom:20px">At Mshel Homes, you're not just selling property — you're empowering Nigerians to achieve a fundamental life goal: owning a piece of the world. That mission drives everything we do, and it starts with our people.</p>
+        <p style="font-size:.9rem;color:var(--text-mid);line-height:1.75;margin-bottom:28px">We invest heavily in our team — through competitive pay, structured training, mentorship, clear progression paths, and a culture that celebrates excellence. In 7 years, many of our first hires now lead entire departments.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="insp-feat"><span class="insp-check">✓</span>Competitive salary + performance bonuses</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Structured onboarding and continuous training</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Clear career progression framework</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Health benefits and employee welfare programmes</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>International exposure and partnership opportunities</div>
+        </div>
+      </div>
+      <div data-reveal="right" data-delay="200">
+        <div style="border-radius:var(--r-xl);overflow:hidden;height:480px">
+          <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Mshel Homes team" loading="lazy" style="width:100%;height:100%;object-fit:cover"/>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERKS -->
+<section class="section section-alt">
+  <div class="container text-center">
+    <span class="eyebrow" style="justify-content:center">Benefits &amp; Perks</span>
+    <h2 class="sec-head">What We Offer Our People</h2>
+    <p class="sec-sub" style="margin:0 auto">We take care of our team so our team can take care of our clients.</p>
+    <div class="perk-grid">
+      <div class="perk-item" data-reveal="up" data-delay="100">
+        <span class="perk-icon">💰</span>
+        <h5>Competitive Pay</h5>
+        <p>Market-leading salaries benchmarked annually, plus performance-based bonuses and incentives.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="200">
+        <span class="perk-icon">📚</span>
+        <h5>Learning &amp; Development</h5>
+        <p>Funded certifications, in-house training programmes, mentorship, and annual learning budgets.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="300">
+        <span class="perk-icon">🏥</span>
+        <h5>Health Coverage</h5>
+        <p>Comprehensive HMO health cover for employees and eligible dependants across all our locations.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="400">
+        <span class="perk-icon">🚀</span>
+        <h5>Career Growth</h5>
+        <p>Transparent promotion paths, quarterly performance reviews, and genuine internal mobility.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="100">
+        <span class="perk-icon">🌍</span>
+        <h5>Global Exposure</h5>
+        <p>Work on international partnerships, attend industry events, and collaborate with global real estate professionals.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="200">
+        <span class="perk-icon">🏠</span>
+        <h5>Staff Property Plans</h5>
+        <p>Exclusive discounted property subscription plans for all staff members — invest in your own future.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="300">
+        <span class="perk-icon">🎉</span>
+        <h5>Team Culture</h5>
+        <p>Regular team outings, retreats, recognition programmes, and a workplace culture built on respect and excellence.</p>
+      </div>
+      <div class="perk-item" data-reveal="up" data-delay="400">
+        <span class="perk-icon">⚡</span>
+        <h5>Fast-Paced Growth</h5>
+        <p>Be part of a company scaling rapidly across Nigeria and Africa — your career grows as we grow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE SECTION (dark) -->
+<section class="section section-dk">
+  <div class="container">
+    <div class="text-center" style="max-width:580px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Our Culture</span>
+      <h2 class="sec-head">Values We Live By Every Day</h2>
+      <p class="sec-sub" style="margin:0 auto">Our workplace culture reflects the same values we bring to our clients.</p>
+    </div>
+    <div class="values-culture">
+      <div class="vc-item" data-reveal="up" data-delay="100"><span class="vc-icon">🏅</span><div><h5>Excellence First</h5><p>We hold ourselves to the highest standards in everything — from client service to internal processes and team conduct.</p></div></div>
+      <div class="vc-item" data-reveal="up" data-delay="200"><span class="vc-icon">🤝</span><div><h5>Integrity Always</h5><p>We are honest with clients, honest with each other, and honest with ourselves. No shortcuts, no compromise.</p></div></div>
+      <div class="vc-item" data-reveal="up" data-delay="300"><span class="vc-icon">💡</span><div><h5>Innovation Mindset</h5><p>We celebrate new ideas and smarter ways of doing things. Curiosity and initiative are always rewarded here.</p></div></div>
+      <div class="vc-item" data-reveal="up" data-delay="100"><span class="vc-icon">👥</span><div><h5>Team First</h5><p>We win together. Collaboration, knowledge-sharing, and supporting your colleagues are core expectations — not nice-to-haves.</p></div></div>
+      <div class="vc-item" data-reveal="up" data-delay="200"><span class="vc-icon">🌱</span><div><h5>Continuous Growth</h5><p>We believe every team member has untapped potential. We create the conditions for people to grow beyond what they thought possible.</p></div></div>
+      <div class="vc-item" data-reveal="up" data-delay="300"><span class="vc-icon">🎯</span><div><h5>Results Focused</h5><p>We measure what matters. Clear goals, transparent tracking, and meaningful recognition when targets are hit.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN ROLES -->
+<section id="open-roles" class="section">
+  <div class="container">
+    <div class="text-center" style="max-width:580px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Open Positions</span>
+      <h2 class="sec-head">Current Vacancies</h2>
+      <p class="sec-sub" style="margin:0 auto">We're growing fast across all departments. Find the role that fits your skills and ambition.</p>
+    </div>
+
+    <!-- Department filters -->
+    <div class="job-filters">
+      <button class="btn btn-navy btn-sm" onclick="filterJobs('all',this)">All Departments</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterJobs('sales',this)">Sales</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterJobs('marketing',this)">Marketing</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterJobs('engineering',this)">Engineering</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterJobs('admin',this)">Admin &amp; Operations</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterJobs('legal',this)">Legal &amp; Compliance</button>
+      <button class="btn btn-outline-gold btn-sm" onclick="filterJobs('tech',this)">Technology</button>
+    </div>
+
+    <div class="job-grid" id="jobGrid">
+
+      <div class="job-card" data-dept="sales" data-reveal="up" data-delay="100">
+        <div class="job-dept">Sales</div>
+        <h4>Senior Property Sales Consultant</h4>
+        <p>Drive revenue by guiding qualified buyers through property selection, payment structuring, and documentation. Minimum 3 years real estate sales experience required.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦180k–₦250k/month + Commission</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Senior Property Sales Consultant')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="sales" data-reveal="up" data-delay="200">
+        <div class="job-dept">Sales</div>
+        <h4>Real Estate Marketing Agent (Field)</h4>
+        <p>Meet and convert prospective clients through field marketing, referrals, and community engagement. Excellent communication and drive required. OND/HND minimum.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Lagos / Kano</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">Base + Commission</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Real Estate Marketing Agent')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="marketing" data-reveal="up" data-delay="100">
+        <div class="job-dept">Marketing</div>
+        <h4>Digital Marketing Specialist</h4>
+        <p>Manage paid social campaigns (Meta, Google), SEO strategy, email marketing, and content performance analytics. 3+ years digital marketing experience required.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja (Hybrid)</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦150k–₦200k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Digital Marketing Specialist')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="marketing" data-reveal="up" data-delay="200">
+        <div class="job-dept">Marketing</div>
+        <h4>Content Creator &amp; Social Media Manager</h4>
+        <p>Create compelling video and written content across Instagram, TikTok, Facebook, and YouTube. Must have a strong portfolio of real estate or lifestyle content.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦100k–₦150k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Content Creator & Social Media Manager')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="engineering" data-reveal="up" data-delay="100">
+        <div class="job-dept">Engineering</div>
+        <h4>Site Engineer (Civil)</h4>
+        <p>Supervise on-site construction activities, ensure quality control, coordinate with contractors, and produce site progress reports. B.Sc Civil Engineering required. COREN registration preferred.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Multiple Sites</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦200k–₦300k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Site Engineer (Civil)')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="engineering" data-reveal="up" data-delay="200">
+        <div class="job-dept">Engineering</div>
+        <h4>Quantity Surveyor</h4>
+        <p>Prepare BOQs, cost estimates, valuations, and payment certificates for ongoing construction projects. Minimum 4 years QS experience required. NIQS membership preferred.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦180k–₦250k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Quantity Surveyor')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="tech" data-reveal="up" data-delay="100">
+        <div class="job-dept">Technology</div>
+        <h4>Frontend Web Developer</h4>
+        <p>Build and maintain Mshel Homes' digital platforms — website, client portal, and internal tools. Strong HTML/CSS/JS skills required. React experience a plus.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Remote / Abuja</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦150k–₦220k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Frontend Web Developer')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="legal" data-reveal="up" data-delay="100">
+        <div class="job-dept">Legal &amp; Compliance</div>
+        <h4>Real Estate Lawyer / Legal Officer</h4>
+        <p>Handle property documentation, title verification, due diligence, contract drafting, and regulatory compliance. Minimum 4 years PQE in real estate law. Called to Nigerian Bar.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦200k–₦280k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Real Estate Lawyer / Legal Officer')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="admin" data-reveal="up" data-delay="100">
+        <div class="job-dept">Admin &amp; Operations</div>
+        <h4>Customer Service / Client Relations Officer</h4>
+        <p>Be the first point of contact for Mshel Homes clients — handling enquiries, complaint resolution, and after-sale support with professionalism and warmth.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja / Lagos</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦80k–₦120k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Customer Service Officer')">Apply Now →</a></div>
+      </div>
+
+      <div class="job-card" data-dept="admin" data-reveal="up" data-delay="200">
+        <div class="job-dept">Admin &amp; Operations</div>
+        <h4>Executive Assistant to MD</h4>
+        <p>Provide high-level administrative support to the Managing Director — diary management, correspondence, meeting coordination, and confidential documentation. 3+ years EA experience required.</p>
+        <div class="job-meta">
+          <span class="job-tag"><i class="fas fa-map-marker-alt" style="margin-right:4px"></i>Abuja</span>
+          <span class="job-tag"><i class="fas fa-briefcase" style="margin-right:4px"></i>Full-time</span>
+          <span class="job-tag">₦150k–₦180k/month</span>
+        </div>
+        <div class="job-apply"><a href="#apply" class="btn btn-navy btn-sm" onclick="setJob('Executive Assistant to MD')">Apply Now →</a></div>
+      </div>
+
+    </div><!-- /job-grid -->
+
+    <div class="text-center" style="margin-top:40px">
+      <p style="color:var(--text-muted);font-size:.9rem;margin-bottom:16px">Don't see a role that fits? We welcome speculative applications from exceptional candidates.</p>
+      <a href="#apply" class="btn btn-ghost" onclick="setJob('Speculative Application')">Send Speculative Application →</a>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATION FORM -->
+<section id="apply" style="background:var(--gold);padding:104px 0">
+  <div class="container">
+    <div class="insp-layout">
+      <div class="insp-text" data-reveal="left">
+        <span class="eyebrow" style="color:var(--navy-dk)">Apply Now</span>
+        <h2>Start Your Mshel Homes Journey</h2>
+        <p>Fill in the form and attach your CV. Our HR team reviews every application and will be in touch within 5 working days.</p>
+        <div class="insp-feats" style="margin-top:24px">
+          <div class="insp-feat"><span class="insp-check">✓</span>Every application reviewed by our HR team</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Response within 5 working days</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Two-stage interview process</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Structured onboarding for all new hires</div>
+        </div>
+        <div style="margin-top:32px">
+          <p style="font-size:.88rem;color:rgba(16,34,68,.75);margin-bottom:8px"><strong>HR Contact:</strong></p>
+          <p style="font-size:.88rem;color:rgba(16,34,68,.75)"><i class="fas fa-envelope" style="margin-right:6px"></i><a href="mailto:careers@mshelhomes.com" style="color:var(--navy-dk)">careers@mshelhomes.com</a></p>
+          <p style="font-size:.88rem;color:rgba(16,34,68,.75);margin-top:6px"><i class="fas fa-phone" style="margin-right:6px"></i><a href="tel:+2348077779287" style="color:var(--navy-dk)">+234 807 777 9287</a></p>
+        </div>
+      </div>
+
+      <div class="insp-form" data-reveal="right" data-delay="200">
+        <h3>Job Application Form</h3>
+        <div class="row2">
+          <div class="fg"><label for="app-fname">First Name *</label><input type="text" id="app-fname" placeholder="Emeka" required/></div>
+          <div class="fg"><label for="app-lname">Last Name *</label><input type="text" id="app-lname" placeholder="Okafor" required/></div>
+        </div>
+        <div class="fg"><label for="app-email">Email Address *</label><input type="email" id="app-email" placeholder="emeka@example.com" required/></div>
+        <div class="fg"><label for="app-phone">Phone Number *</label><input type="tel" id="app-phone" placeholder="+234 800 000 0000" required/></div>
+        <div class="fg">
+          <label for="app-role">Position Applying For *</label>
+          <select id="app-role">
+            <option value="">Select a role</option>
+            <option>Senior Property Sales Consultant</option>
+            <option>Real Estate Marketing Agent</option>
+            <option>Digital Marketing Specialist</option>
+            <option>Content Creator &amp; Social Media Manager</option>
+            <option>Site Engineer (Civil)</option>
+            <option>Quantity Surveyor</option>
+            <option>Frontend Web Developer</option>
+            <option>Real Estate Lawyer / Legal Officer</option>
+            <option>Customer Service Officer</option>
+            <option>Executive Assistant to MD</option>
+            <option>Speculative Application</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="app-location">Preferred Location</label>
+          <select id="app-location">
+            <option value="">Select location</option>
+            <option>Abuja</option><option>Lagos</option><option>Kano</option><option>Yola</option><option>Remote</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="app-exp">Years of Experience</label>
+          <select id="app-exp">
+            <option value="">Select range</option>
+            <option>0–1 years (Entry Level)</option>
+            <option>2–3 years</option>
+            <option>4–6 years</option>
+            <option>7–10 years</option>
+            <option>10+ years</option>
+          </select>
+        </div>
+        <div class="fg"><label for="app-msg">Why do you want to join Mshel Homes? *</label><textarea id="app-msg" placeholder="Tell us about yourself, your experience, and why Mshel Homes…" style="min-height:110px" required></textarea></div>
+        <div class="fg">
+          <label for="app-cv">Upload CV (PDF, DOC — max 5MB)</label>
+          <input type="file" id="app-cv" accept=".pdf,.doc,.docx" style="background:var(--white)"/>
+        </div>
+        <button class="btn btn-navy btn-lg btn-block" onclick="submitApplication(event)">
+          <i class="fas fa-paper-plane" style="margin-right:8px"></i>Submit Application
+        </button>
+        <div id="app-feedback"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="logo-png.webp" alt="Mshel Homes Logo"/>
+        <p>Own a Piece of the World. Nigeria's trusted real estate developer since 2018.</p>
+        <div class="socials">
+          <a href="https://facebook.com" target="_blank" class="soc-icon soc-fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" class="soc-icon soc-ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="soc-icon soc-li" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" class="soc-icon soc-yt" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://tiktok.com" target="_blank" class="soc-icon soc-tt" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/2348077779287" target="_blank" class="soc-icon soc-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Careers</h5><ul>
+        <li><a href="#open-roles">Open Roles</a></li>
+        <li><a href="#apply">Apply Now</a></li>
+        <li><a href="about.html">About Mshel Homes</a></li>
+        <li><a href="index.html#earn-cta">Earn with Us</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Properties</h5><ul>
+        <li><a href="ultra.html">Ultra Estates</a></li>
+        <li><a href="sites-services.html">Sites &amp; Services</a></li>
+        <li><a href="third-party.html">Third Party Sale</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact HR</h5><div class="fc-items">
+        <div class="fc-item"><span class="ico"><i class="fas fa-envelope"></i></span><a href="mailto:careers@mshelhomes.com">careers@mshelhomes.com</a></div>
+        <div class="fc-item"><span class="ico"><i class="fas fa-phone"></i></span><a href="tel:+2348077779287">+234 807 777 9287</a></div>
+        <div class="fc-item"><span class="ico"><i class="fas fa-map-marker-alt"></i></span><p>The Mshel Hub, Guzape, Abuja.</p></div>
+      </div></div>
+    </div>
+    <div class="footer-btm"><p>© <span id="yr"></span> Mshel Homes. All rights reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p></div>
+  </div>
+</footer>
+
+<button id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+<script>
+// Filter jobs by department
+function filterJobs(dept, btn) {
+  document.querySelectorAll('.job-card').forEach(c => {
+    c.style.display = (dept === 'all' || c.dataset.dept === dept) ? 'flex' : 'none';
+  });
+  document.querySelectorAll('.job-filters button').forEach(b => {
+    b.classList.remove('btn-navy'); b.classList.add('btn-outline-gold');
+  });
+  if (btn) { btn.classList.remove('btn-outline-gold'); btn.classList.add('btn-navy'); }
+}
+
+// Pre-fill role from job card
+function setJob(role) {
+  const sel = document.getElementById('app-role');
+  if (sel) {
+    for (let o of sel.options) {
+      if (o.value === role || o.text === role) { sel.value = o.value; break; }
+    }
+  }
+  // Smooth scroll to form
+  const form = document.getElementById('apply');
+  if (form) { const top = form.getBoundingClientRect().top + window.scrollY - 76; window.scrollTo({ top, behavior: 'smooth' }); }
+}
+
+// Application form submit
+function submitApplication(e) {
+  e.preventDefault();
+  const fname = document.getElementById('app-fname')?.value.trim();
+  const lname = document.getElementById('app-lname')?.value.trim();
+  const email = document.getElementById('app-email')?.value.trim();
+  const phone = document.getElementById('app-phone')?.value.trim();
+  const msg   = document.getElementById('app-msg')?.value.trim();
+  const fb    = document.getElementById('app-feedback');
+
+  if (!fname) return showAppFb(fb, 'First name is required.', false);
+  if (!lname) return showAppFb(fb, 'Last name is required.', false);
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showAppFb(fb, 'A valid email is required.', false);
+  if (!phone) return showAppFb(fb, 'Phone number is required.', false);
+  if (!msg)   return showAppFb(fb, 'Please tell us why you want to join Mshel Homes.', false);
+
+  const btn = e.target;
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:8px"></i>Submitting…';
+
+  setTimeout(() => {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="fas fa-paper-plane" style="margin-right:8px"></i>Submit Application';
+    showAppFb(fb, '✅ Application received! Our HR team will be in touch within 5 working days. Thank you for your interest in Mshel Homes.', true);
+    ['app-fname','app-lname','app-email','app-phone','app-msg'].forEach(id => {
+      const el = document.getElementById(id); if (el) el.value = '';
+    });
+    document.getElementById('app-role').value = '';
+    document.getElementById('app-location').value = '';
+    document.getElementById('app-exp').value = '';
+  }, 1600);
+}
+
+function showAppFb(el, text, ok) {
+  if (!el) return;
+  el.style.display = 'block';
+  el.style.color = ok ? '#166534' : '#991b1b';
+  el.style.background = ok ? '#dcfce7' : '#fee2e2';
+  el.style.padding = '12px 16px';
+  el.style.borderRadius = '6px';
+  el.style.marginTop = '12px';
+  el.textContent = text;
+  setTimeout(() => { el.style.display = 'none'; }, 10000);
+}
+</script>
+</body>
+</html>

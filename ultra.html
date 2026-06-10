@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Ultra Estates | Mshel Homes</title>
+<meta name="description" content="Explore Mshel Homes Ultra Estates — premium gated communities with world-class architecture, luxury finishes, and 24/7 security across Nigeria."/>
+<link rel="icon" href="logo-png.webp"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="pgbar"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><img src="logo-png.webp" alt="Mshel Homes Logo"/></a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item">
+        <a href="index.html#about" class="nav-link">About <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="index.html#about"><span class="dd-icon">🏢</span>About Us</a>
+          <a href="index.html#achievements"><span class="dd-icon">🏆</span>Achievements</a>
+          <a href="index.html#services"><span class="dd-icon">⚙️</span>Services</a>
+          <a href="index.html#faq"><span class="dd-icon">❓</span>FAQ</a>
+          <a href="index.html#contact"><span class="dd-icon">✉️</span>Contact</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="ultra.html" class="nav-link active">Properties <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="ultra.html"><span class="dd-icon">💎</span>Ultra Estates</a>
+          <a href="sites-services.html"><span class="dd-icon">🌱</span>Sites &amp; Services</a>
+          <a href="third-party.html"><span class="dd-icon">🔑</span>Third Party Sale</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="index.html#locations" class="nav-link">Our Offices <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Lagos Branch</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Kano Branch</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Yola Branch</a>
+          <a href="index.html#locations"><span class="dd-icon">📍</span>Wuse Office</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="#" class="nav-link">Career</a></li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Login <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#"><span class="dd-icon">👤</span>Staff Login</a>
+          <a href="#"><span class="dd-icon">🏠</span>Client Login</a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <a href="index.html#contact" class="btn btn-outline-white btn-sm">Book Inspection</a>
+      <a href="index.html#earn-cta" class="earn-pill">✦ Earn with Us</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="mob-overlay" id="mobOverlay"></div>
+<nav class="mob-nav" id="mobNav">
+  <div class="mob-header">
+    <img src="logo-png.webp" alt="Mshel Homes"/>
+    <button class="mob-close" id="mobClose">✕</button>
+  </div>
+  <div class="mob-links">
+    <div class="mob-item"><a href="index.html" class="mob-row" style="display:block">Home</a></div>
+    <div class="mob-item">
+      <div class="mob-row" onclick="toggleSub('sub-props')">Properties <span class="mob-arrow">▾</span></div>
+      <div class="mob-sub" id="sub-props">
+        <a href="ultra.html">Ultra Estates</a>
+        <a href="sites-services.html">Sites &amp; Services</a>
+        <a href="third-party.html">Third Party Sale</a>
+      </div>
+    </div>
+    <div class="mob-item"><a href="index.html#about" class="mob-row" style="display:block">About</a></div>
+    <div class="mob-item"><a href="index.html#contact" class="mob-row" style="display:block">Contact</a></div>
+  </div>
+  <div class="mob-footer">
+    <a href="index.html#earn-cta" class="btn btn-gold btn-block">✦ Earn with Us</a>
+    <a href="index.html#contact" class="btn btn-outline-white btn-block">Book Inspection</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="sub-hero">
+  <div class="sub-hero-bg" style="background-image:url('https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
+  <div class="sub-hero-ov"></div>
+  <div class="container sub-hero-content">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a><span class="sep">/</span>
+      <a href="ultra.html">Properties</a><span class="sep">/</span>
+      <span class="cur">Ultra Estates</span>
+    </div>
+    <span class="eyebrow">Premium Living</span>
+    <h1>Ultra Estates</h1>
+    <p>Where architectural excellence meets intelligent design. Built for those who demand the very best — fully serviced, gated communities redefining luxury in Nigeria.</p>
+    <div class="sub-btns">
+      <a href="index.html#contact" class="btn btn-gold btn-lg">Book a Free Inspection</a>
+      <a href="#listings" class="btn btn-outline-white btn-lg">Browse Listings ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO STATS -->
+<section style="background:var(--navy);padding:0">
+  <div class="container">
+    <div class="stats-row" style="grid-template-columns:repeat(4,1fr)">
+      <div class="stat-col"><span class="stat-num" data-count="15" data-suf="+">0</span><span class="stat-lbl">Ultra Estates</span></div>
+      <div class="stat-col"><span class="stat-num" data-count="1200" data-suf="+">0</span><span class="stat-lbl">Units Sold</span></div>
+      <div class="stat-col"><span class="stat-num" data-count="8" data-suf=" States">0</span><span class="stat-lbl">Across Nigeria</span></div>
+      <div class="stat-col"><span class="stat-num" data-count="98" data-suf="%">0</span><span class="stat-lbl">Client Satisfaction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT MAKES ULTRA DIFFERENT -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
+      <div data-reveal="left">
+        <span class="eyebrow">The Ultra Difference</span>
+        <h2 class="sec-head">Engineered for Exceptional Living</h2>
+        <p class="sec-sub">Ultra Estates are not just homes — they are carefully planned communities designed around the modern Nigerian family's aspirations. Every detail is deliberate, every finish is premium.</p>
+        <div style="margin-top:32px;display:flex;flex-direction:column;gap:14px">
+          <div class="insp-feat"><span class="insp-check">✓</span>Fully perimeter-fenced and gated communities</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>24/7 professional security with CCTV surveillance</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Paved internal road networks with drainage</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Dedicated recreational and green spaces</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Proximity to major infrastructure and amenities</div>
+          <div class="insp-feat"><span class="insp-check">✓</span>Flexible payment plans — spread up to 24 months</div>
+        </div>
+        <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap">
+          <a href="index.html#contact" class="btn btn-navy">Book Inspection</a>
+          <a href="#payment" class="btn btn-ghost">View Payment Plans</a>
+        </div>
+      </div>
+      <div data-reveal="right" data-delay="200">
+        <div style="position:relative;border-radius:var(--r-xl);overflow:hidden;height:480px">
+          <img src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Ultra estate exterior" loading="lazy" style="width:100%;height:100%;object-fit:cover"/>
+          <div style="position:absolute;bottom:24px;left:24px;background:var(--gold);color:var(--navy-dk);padding:16px 20px;border-radius:var(--r);font-weight:700;font-size:.85rem;box-shadow:var(--sh-gold)">
+            <strong style="font-family:var(--ff-display);font-size:1.8rem;display:block;line-height:1">💎</strong>
+            Ultra Certified<br/>Premium Estate
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED LISTINGS -->
+<section id="listings" class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="max-width:600px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Available Properties</span>
+      <h2 class="sec-head">Current Ultra Listings</h2>
+      <p class="sec-sub" style="margin:0 auto">Browse our current portfolio of available Ultra Estate plots and units. All properties are title-verified and ready for immediate subscription.</p>
+    </div>
+    <div class="listing-grid">
+      <div class="lc" data-reveal="up" data-delay="100">
+        <div class="lc-img">
+          <img src="https://images.pexels.com/photos/1643389/pexels-photo-1643389.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hutu Exclusive Estate Abuja" loading="lazy"/>
+          <span class="lc-badge">Available</span>
+          <div class="lc-price">₦12,500,000<small>per plot</small></div>
+        </div>
+        <div class="lc-body">
+          <h4>Hutu Exclusive Estate</h4>
+          <p>Mshel Homes' flagship Ultra estate in Abuja — a masterpiece of modern urban planning with premium infrastructure and world-class finishes.</p>
+          <div class="lc-chips"><span class="lc-chip">Abuja</span><span class="lc-chip">Fully Serviced</span><span class="lc-chip">Gated</span><span class="lc-chip">CCTV</span></div>
+          <a href="index.html#contact" class="btn btn-navy btn-block">Enquire Now</a>
+        </div>
+      </div>
+      <div class="lc" data-reveal="up" data-delay="200">
+        <div class="lc-img">
+          <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mshel Grandeur Estate" loading="lazy"/>
+          <span class="lc-badge">Fast Selling</span>
+          <div class="lc-price">₦8,000,000<small>per plot</small></div>
+        </div>
+        <div class="lc-body">
+          <h4>Mshel Grandeur — Kano</h4>
+          <p>An Ultra estate tailored for Northern Nigeria's rising professional class — blending local culture with contemporary luxury living standards.</p>
+          <div class="lc-chips"><span class="lc-chip">Kano</span><span class="lc-chip">Gated</span><span class="lc-chip">Paved Roads</span><span class="lc-chip">Solar Ready</span></div>
+          <a href="index.html#contact" class="btn btn-navy btn-block">Enquire Now</a>
+        </div>
+      </div>
+      <div class="lc" data-reveal="up" data-delay="300">
+        <div class="lc-img">
+          <img src="https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mshel Pearl Estate Lagos" loading="lazy"/>
+          <span class="lc-badge" style="background:var(--navy);color:var(--white)">New Launch</span>
+          <div class="lc-price">₦18,000,000<small>per plot</small></div>
+        </div>
+        <div class="lc-body">
+          <h4>Mshel Pearl — Lagos</h4>
+          <p>Brand-new Ultra launch in Lagos — strategically positioned within Nigeria's economic capital for maximum appreciation potential.</p>
+          <div class="lc-chips"><span class="lc-chip">Lagos</span><span class="lc-chip">New Launch</span><span class="lc-chip">High ROI</span><span class="lc-chip">Flexible Payment</span></div>
+          <a href="index.html#contact" class="btn btn-navy btn-block">Enquire Now</a>
+        </div>
+      </div>
+      <div class="lc" data-reveal="up" data-delay="100">
+        <div class="lc-img">
+          <img src="https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Royal Gardens Yola" loading="lazy"/>
+          <span class="lc-badge">Limited Units</span>
+          <div class="lc-price">₦5,500,000<small>per plot</small></div>
+        </div>
+        <div class="lc-body">
+          <h4>Royal Gardens — Yola</h4>
+          <p>An Ultra estate opening new frontiers of luxury living in Adamawa State — a rare opportunity at an accessible price point with strong growth potential.</p>
+          <div class="lc-chips"><span class="lc-chip">Yola</span><span class="lc-chip">Limited Units</span><span class="lc-chip">High Growth</span></div>
+          <a href="index.html#contact" class="btn btn-navy btn-block">Enquire Now</a>
+        </div>
+      </div>
+      <div class="lc" data-reveal="up" data-delay="200">
+        <div class="lc-img">
+          <img src="https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mshel Zenith Abuja" loading="lazy"/>
+          <span class="lc-badge">Available</span>
+          <div class="lc-price">₦9,000,000<small>per plot</small></div>
+        </div>
+        <div class="lc-body">
+          <h4>Mshel Zenith — Abuja</h4>
+          <p>A prestigious Ultra estate in the heart of Abuja's fast-developing corridor — offering premium plots with all infrastructure already in place.</p>
+          <div class="lc-chips"><span class="lc-chip">Abuja</span><span class="lc-chip">Fully Serviced</span><span class="lc-chip">Perimeter Fence</span></div>
+          <a href="index.html#contact" class="btn btn-navy btn-block">Enquire Now</a>
+        </div>
+      </div>
+      <div class="lc" data-reveal="up" data-delay="300">
+        <div class="lc-img">
+          <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mshel Crest Estate" loading="lazy"/>
+          <span class="lc-badge">Coming Soon</span>
+          <div class="lc-price">₦7,500,000<small>pre-launch price</small></div>
+        </div>
+        <div class="lc-body">
+          <h4>Mshel Crest — Abuja Phase 2</h4>
+          <p>Register your interest now for Phase 2 of our most sought-after Abuja estate and lock in the pre-launch price before public release.</p>
+          <div class="lc-chips"><span class="lc-chip">Abuja</span><span class="lc-chip">Pre-Launch</span><span class="lc-chip">Best Price</span></div>
+          <a href="index.html#contact" class="btn btn-outline-gold btn-block">Register Interest</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEY FEATURES -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="max-width:580px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Estate Features</span>
+      <h2 class="sec-head">Everything Included. Nothing Compromised.</h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-item" data-reveal="up" data-delay="100"><span class="feat-ico">🚧</span><div><h5>Perimeter Fencing</h5><p>Every Ultra estate is fully fenced with controlled entry and exit points for maximum security.</p></div></div>
+      <div class="feat-item" data-reveal="up" data-delay="200"><span class="feat-ico">🛣️</span><div><h5>Paved Road Network</h5><p>Well-laid internal roads with proper drainage ensuring all-season accessibility.</p></div></div>
+      <div class="feat-item" data-reveal="up" data-delay="300"><span class="feat-ico">💡</span><div><h5>Street Lighting</h5><p>Energy-efficient street lights across all internal roads creating a safe night environment.</p></div></div>
+      <div class="feat-item" data-reveal="up" data-delay="100"><span class="feat-ico">🌿</span><div><h5>Green Spaces</h5><p>Landscaped parks and recreational areas designed for community wellbeing.</p></div></div>
+      <div class="feat-item" data-reveal="up" data-delay="200"><span class="feat-ico">📡</span><div><h5>Telecoms Ready</h5><p>Pre-installed conduits for fibre-optic broadband connectivity in every plot.</p></div></div>
+      <div class="feat-item" data-reveal="up" data-delay="300"><span class="feat-ico">📜</span><div><h5>Clean Title</h5><p>All estates come with verified titles — C of O or Governor's Consent — protecting your investment.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO BUY -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="max-width:580px;margin:0 auto">
+      <span class="eyebrow" style="justify-content:center">Buying Process</span>
+      <h2 class="sec-head">Four Simple Steps to Ownership</h2>
+    </div>
+    <div class="process">
+      <div class="ps-item" data-reveal="up" data-delay="100"><div class="ps-num">1</div><h5>Book Inspection</h5><p>Schedule a free site visit with a dedicated Mshel consultant at your convenience.</p></div>
+      <div class="ps-item" data-reveal="up" data-delay="200"><div class="ps-num">2</div><h5>Choose Your Plot</h5><p>Select the plot, size, and location that fits your goals and budget.</p></div>
+      <div class="ps-item" data-reveal="up" data-delay="300"><div class="ps-num">3</div><h5>Sign &amp; Pay</h5><p>Review and sign documents, then make your initial payment to secure the property.</p></div>
+      <div class="ps-item" data-reveal="up" data-delay="400"><div class="ps-num">4</div><h5>Get Your Title</h5><p>Receive your verified land documentation and become a proud Mshel Homes owner.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT PLANS -->
+<section id="payment" class="section section-dk">
+  <div class="container text-center">
+    <span class="eyebrow" style="justify-content:center">Flexible Financing</span>
+    <h2 class="sec-head">Payment Plans Designed for You</h2>
+    <p class="sec-sub" style="margin:0 auto;color:rgba(255,255,255,.65)">Choose the plan that fits your financial situation. All plans include full title documentation.</p>
+    <div class="plan-grid">
+      <div class="plan" data-reveal="up" data-delay="100">
+        <h4>Outright</h4>
+        <div class="plan-price">100%<span> upfront</span></div>
+        <p class="plan-desc">Pay in full and receive up to 5% discount on listed price.</p>
+        <ul class="plan-feats">
+          <li>Immediate title processing</li>
+          <li>5% price discount</li>
+          <li>Priority plot selection</li>
+          <li>Free survey &amp; documentation</li>
+        </ul>
+        <a href="index.html#contact" class="btn btn-outline-gold btn-block">Get Started</a>
+      </div>
+      <div class="plan pop" data-reveal="up" data-delay="200">
+        <span class="pop-tag">Most Popular</span>
+        <h4>12-Month Plan</h4>
+        <div class="plan-price">30%<span> deposit</span></div>
+        <p class="plan-desc">Balance spread over 12 monthly instalments. Most chosen plan.</p>
+        <ul class="plan-feats">
+          <li>30% initial deposit</li>
+          <li>12 monthly payments</li>
+          <li>Title on completion</li>
+          <li>Dedicated account manager</li>
+        </ul>
+        <a href="index.html#contact" class="btn btn-gold btn-block">Get Started</a>
+      </div>
+      <div class="plan" data-reveal="up" data-delay="300">
+        <h4>24-Month Plan</h4>
+        <div class="plan-price">20%<span> deposit</span></div>
+        <p class="plan-desc">Lowest monthly payments — perfect for salary earners and diaspora investors.</p>
+        <ul class="plan-feats">
+          <li>20% initial deposit</li>
+          <li>24 monthly payments</li>
+          <li>Title on completion</li>
+          <li>Flexible top-up option</li>
+        </ul>
+        <a href="index.html#contact" class="btn btn-outline-gold btn-block">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section style="background:var(--gold);padding:72px 0">
+  <div class="container text-center">
+    <h2 style="color:var(--navy-dk);font-size:clamp(1.8rem,3vw,2.6rem)" data-reveal="up">Ready to Own Your Ultra Estate?</h2>
+    <p style="color:rgba(16,34,68,.75);margin:14px auto 32px;max-width:520px;font-size:1.05rem" data-reveal="up" data-delay="100">Speak with a Mshel Homes consultant today — free inspection, no obligation, no pressure.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap" data-reveal="up" data-delay="200">
+      <a href="index.html#contact" class="btn btn-navy btn-lg">Book Free Inspection</a>
+      <a href="tel:+2348077779287" class="btn btn-ghost btn-lg">📞 Call Us Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="logo-png.webp" alt="Mshel Homes Logo"/>
+        <p>Own a Piece of the World. Nigeria's trusted real estate developer since 2018.</p>
+        <div class="socials">
+          <a href="#" class="soc-icon" aria-label="Facebook">f</a>
+          <a href="#" class="soc-icon" aria-label="Instagram">ig</a>
+          <a href="#" class="soc-icon" aria-label="LinkedIn">in</a>
+          <a href="#" class="soc-icon" aria-label="YouTube">▶</a>
+          <a href="#" class="soc-icon" aria-label="TikTok">♪</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Properties</h5>
+        <ul>
+          <li><a href="ultra.html">Ultra Estates</a></li>
+          <li><a href="sites-services.html">Sites &amp; Services</a></li>
+          <li><a href="third-party.html">Third Party Sale</a></li>
+          <li><a href="index.html#earn-cta">Earn with Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#achievements">Achievements</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#blog">Blog</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact Us</h5>
+        <div class="fc-items">
+          <div class="fc-item"><span class="ico">📍</span><p>The Mshel Hub, No. 2 Julius Adelusi Street, Guzape, Abuja.</p></div>
+          <div class="fc-item"><span class="ico">📞</span><a href="tel:+2348077779287">+234 807 777 9287</a></div>
+          <div class="fc-item"><span class="ico">✉️</span><a href="mailto:info@mshelhomes.com">info@mshelhomes.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-btm">
+      <p>© <span id="yr"></span> Mshel Homes. All rights reserved.</p>
+      <p><a href="index.html#faq">FAQ</a> · <a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a></p>
+    </div>
+  </div>
+</footer>
+<button id="scroll-top" aria-label="Scroll to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
